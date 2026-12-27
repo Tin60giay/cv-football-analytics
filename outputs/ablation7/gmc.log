@@ -1,0 +1,7 @@
+SNMOT-151 9 {'name': 'SNMOT-151', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-157 9 {'name': 'SNMOT-157', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-163 9 {'name': 'SNMOT-163', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-170 9 {'name': 'SNMOT-170', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-136 8 {'name': 'SNMOT-136', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-139 8 {'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}
+SNMOT-145 8 {'name': 'SNMOT-145', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}

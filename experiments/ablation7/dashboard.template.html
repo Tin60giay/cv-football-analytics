@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Football · Ablation Study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#132e36;font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1320px;margin:auto;padding:0 28px 60px}header{background:#103240;color:white;border-bottom:5px solid #51d4b3}header main{padding-top:28px;padding-bottom:25px}h1{font-size:clamp(26px,3.3vw,44px);margin:5px 0;letter-spacing:-1px;line-height:1.18}header p{color:#cee0e3;margin:8px 0}.eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;color:#5fe3bd}h2{font-size:22px;margin:24px 0 10px}p{margin:7px 0}section{background:white;border:1px solid #dce5e6;padding:18px 20px;border-radius:10px;margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cards section{margin-bottom:0}.cards strong{font-size:29px;line-height:1.2}small,.note{color:#526873;font-size:14px}.chip{color:#006655;background:#e0f7ed;display:inline-block;border-radius:4px;font-size:14px;font-weight:bold;padding:3px 9px;float:right}.big{font-size:24px;font-weight:700;color:#07665d}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px}select,button{font:inherit;padding:6px 10px;border:1px solid #bdcbce;background:white;color:#163641;cursor:pointer;border-radius:6px}button.on{background:#134653;color:white;border-color:#134653}.scroll{overflow:auto;max-height:650px}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:right}td,th{padding:9px;border-bottom:1px solid #e4ebed}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}th{font-weight:600;background:#e9eff2;position:sticky;top:0;z-index:1}th[data-id]{cursor:pointer}tr.pick{background:#e0f7ed;font-weight:600}tbody tr:hover{background:#eff7fa}.bar{display:grid;grid-template-columns:140px 1fr 78px;gap:9px;align-items:center;margin:8px 0}.bar span{text-align:right}.track{background:#eef2f3;border-radius:4px;overflow:hidden}.track div{height:14px;background:#709baf}.bar.pick .track div{background:#058571}.bar.pick{color:#036154;font-weight:700}a{color:#04675d}#hint{margin:13px 0}details{margin:15px 0}summary{font-weight:bold;cursor:pointer}button:focus-visible,select:focus-visible,th:focus-visible{outline:3px solid #e98931}
+@media(max-width:820px){.cards{grid-template-columns:1fr;gap:0}main{padding:0 10px 30px}section{padding:14px}.bar{grid-template-columns:86px 1fr 66px}}
+</style>
+<header><main><div class=eyebrow>CV FOOTBALL &nbsp; / &nbsp; SOCCERNET TRACKING</div><h1>Thành phần nào giúp giữ đúng ID cầu thủ?</h1>
+<p>3 detector · 7 clip × 30 giây · 24 cấu hình cho mỗi detector · 504 lượt chấm</p></main></header>
+<main>
+<h2>Cấu hình chọn trên game 9</h2><p class=note>Ưu tiên IDF1 trung bình trên 4 clip. Khi bằng điểm, ưu tiên phân đội chính xác hơn, sau đó ít đổi ID hơn. Game 8 gồm 3 clip đã xem trước, dùng để kiểm tra lại.</p>
+<div id=cards class=cards></div>
+<h2>So sánh từng thành phần</h2>
+<section><div class=flow id=models></div><p class=flow><label>Tập dữ liệu <select id=split><option value=9>Game 9 · chọn cấu hình</option><option value=8>Game 8 · kiểm tra lại</option></select></label><label>Clip <select id=clip></select></label><label>Chỉ số <select id=metric></select></label></p>
+<p id=hint></p><div id=bars></div>
+<p class=note>Các cột luôn giữ nguyên cấu hình đã chọn trên game 9. Mốc A dùng BoT-SORT cơ bản. F+V+P tương ứng các bước của nhánh người trong video FULL.</p></section>
+<h2>Toàn bộ 24 cấu hình</h2>
+<p class=note>Bấm tiêu đề cột để sắp xếp. Hàng xanh đánh dấu lựa chọn cố định. +V gồm tổng hợp màu áo theo track và bỏ phiếu đội. +P lọc vị trí chân theo vùng sân. Các ID độc lập giữa clip.</p>
+<section><div class=scroll><table><thead id=head></thead><tbody id=rows></tbody></table></div></section>
+<details open><summary>Cách đọc kết quả</summary>
+<p>IDF1 đo độ nhất quán về danh tính. MOTA phạt bỏ sót, nhận thừa và đổi ID. Số lần đổi ID và đứt đoạn càng thấp càng tốt. Tổng số lỗi chỉ so sánh được khi dùng cùng bộ clip.</p>
+<p>Chấm cầu thủ và thủ môn với IoU ≥ 0,5. Độ đúng đội chỉ tính trên box cầu thủ ghép được, gồm cả trường hợp chưa xác định đội trong mẫu số. Tỷ lệ có đội cho biết bao nhiêu box ghép được đã được gán nhãn đội. Các tỷ lệ lấy trung bình đều theo clip.</p>
+<p>Không dùng bóng, P2 hay nhãn thật để quyết định liên kết track. GTA-Link và phân đội offline sử dụng thông tin tương lai trong clip. So sánh này chưa đo độ trễ khi triển khai trực tiếp.</p></details>
+<div class=flow><a href="report.md">Ghi chú báo cáo</a><a href="all_clips.csv">504 lượt chấm</a><a href="summary.csv">Tổng hợp theo game</a><a href="paired_deltas.csv">Chênh lệch theo cặp</a><a href="selected.json">Cấu hình đã chọn</a></div>
+</main>
+<script>
+const {data,summary,names,methods,winners}=__DATA__;
+const $=id=>document.getElementById(id);
+const labels={idf1:'IDF1 ↑',mota:'MOTA ↑',num_switches:'Đổi ID ↓',num_fragmentations:'Đứt đoạn ↓',team_acc:'Đúng đội ↑',coverage:'Có đội ↑',precision:'Precision ↑',recall:'Recall ↑',num_false_positives:'Thừa ↓',num_misses:'Bỏ sót ↓',removed:'Box lọc bỏ'};
+const pct=['idf1','mota','team_acc','coverage','precision','recall'];
+const fmt=(v,k='idf1')=>pct.includes(k)?(100*v).toFixed(2).replace('.',',')+'%':v.toLocaleString('vi-VN');
+let model='v8',order='idf1',dir=-1;
+for(const [tag,name] of Object.entries(names)){
+ const win=winners[tag],find=g=>summary.find(r=>r.model===tag&&r.game===g&&r.code===win.code);
+ $('cards').innerHTML+='<section><span class=chip>'+win.code+'</span><b>'+name+'</b><p>'+methods[win.code[0]]+'</p><small>IDF1 · game 9 → game 8</small><div class=big>'+fmt(find(9).idf1)+' → '+fmt(find(8).idf1)+'</div><small>Game 8 · '+find(8).num_switches+' lần đổi ID · '+fmt(find(8).team_acc)+' đúng đội</small></section>';
+ let btn=document.createElement('button');btn.textContent=name;btn.dataset.tag=tag;btn.onclick=()=>{model=tag;draw()};$('models').append(btn)
+}
+for(const [id,title] of Object.entries(labels))$('metric').add(new Option(title,id));
+function setclip(){
+ $('clip').replaceChildren(new Option('Tất cả','0'));
+ for(let n of (+$('split').value===9?[151,157,163,170]:[136,139,145]))$('clip').add(new Option('SNMOT-'+n,n));
+ draw()
+}
+function draw(){
+ const game=+$('split').value,clip=+$('clip').value,k=$('metric').value,win=winners[model].code;
+ const subset=(clip?data:summary).filter(r=>r.model===model&&r.game===game&&(!clip||r.clip===clip));
+ for(let b of $('models').children)b.className=b.dataset.tag===model?'on':'';
+ const by=c=>subset.find(r=>r.code===c),best=by(win),delta=best[k]-by('A')[k];
+ $('hint').textContent=win+' so với A   ·   '+labels[k]+'   '+(delta>0?'+':'')+(pct.includes(k)?(100*delta).toFixed(2).replace('.',',')+' điểm %':delta);
+ const items=[...new Set(['A','B','C','D','E','F','F+V+P',win])].map(by);
+ const scale=pct.includes(k)?1:Math.max(1,...items.map(r=>r[k]));
+ $('bars').innerHTML=items.map(r=>'<div class="bar '+(r.code===win?'pick':'')+'"><b>'+r.code+'</b><div class=track><div style="width:'+Math.max(0,r[k]/scale*100)+'%"></div></div><span>'+fmt(r[k],k)+'</span></div>').join('');
+ $('head').innerHTML='<tr><th>Mã</th><th>Tracking</th>'+Object.entries(labels).map(([id,v])=>'<th tabindex="0" data-id="'+id+'">'+v+(id===order?(dir===1?' ▴':' ▾'):'')+'</th>').join('')+'</tr>';
+ for(let el of $('head').querySelectorAll('th[data-id]')){
+    el.onclick=()=>{let a=el.dataset.id;dir=order===a?-dir:pct.includes(a)?-1:1;order=a;draw()};el.onkeydown=e=>{if(e.key==='Enter')el.click()}
+ }
+ $('rows').innerHTML=subset.sort((a,b)=>dir*(a[order]-b[order])||b.team_acc-a.team_acc).map(r=>'<tr class="'+(r.code===win?'pick':'')+'"><td>'+r.code+'</td><td>'+methods[r.method]+'</td>'+Object.keys(labels).map(a=>'<td>'+fmt(r[a],a)+'</td>').join('')+'</tr>').join('')
+}
+$('split').onchange=setclip;$('clip').onchange=draw;$('metric').onchange=()=>{order=$('metric').value;dir=pct.includes(order)?-1:1;draw()};setclip();
+</script></html>

@@ -1,0 +1,95 @@
+{
+  "source": "roboflow_soccer_reference_results.zip",
+  "best_sha256": "3ff57ba2a1315d6b5e728010f353ca991563500050a48440c20f6b548e2303f5",
+  "dataset_fingerprint": "178dacd89d178f372acdcc28893b708df3d37fbb309a75d408893dd1435f2cdf",
+  "runtime": "Ultralytics 8.2.63 / torch 2.3.1+cu121 / eval batch 16",
+  "rounded_cli_metrics": true,
+  "val": {
+    "all": {
+      "images": 43,
+      "instances": 1025,
+      "precision": 0.901,
+      "recall": 0.856,
+      "ap50": 0.889,
+      "ap50_95": 0.687
+    },
+    "classes": {
+      "ball": {
+        "images": 39,
+        "instances": 39,
+        "precision": 0.813,
+        "recall": 0.558,
+        "ap50": 0.638,
+        "ap50_95": 0.343
+      },
+      "goalkeeper": {
+        "images": 32,
+        "instances": 32,
+        "precision": 0.907,
+        "recall": 0.91,
+        "ap50": 0.941,
+        "ap50_95": 0.807
+      },
+      "player": {
+        "images": 43,
+        "instances": 853,
+        "precision": 0.952,
+        "recall": 0.988,
+        "ap50": 0.993,
+        "ap50_95": 0.864
+      },
+      "referee": {
+        "images": 43,
+        "instances": 101,
+        "precision": 0.933,
+        "recall": 0.969,
+        "ap50": 0.984,
+        "ap50_95": 0.736
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "images": 19,
+      "instances": 454,
+      "precision": 0.926,
+      "recall": 0.88,
+      "ap50": 0.919,
+      "ap50_95": 0.687
+    },
+    "classes": {
+      "ball": {
+        "images": 17,
+        "instances": 18,
+        "precision": 1.0,
+        "recall": 0.646,
+        "ap50": 0.75,
+        "ap50_95": 0.34
+      },
+      "goalkeeper": {
+        "images": 14,
+        "instances": 14,
+        "precision": 0.867,
+        "recall": 0.933,
+        "ap50": 0.951,
+        "ap50_95": 0.781
+      },
+      "player": {
+        "images": 19,
+        "instances": 379,
+        "precision": 0.941,
+        "recall": 0.987,
+        "ap50": 0.992,
+        "ap50_95": 0.879
+      },
+      "referee": {
+        "images": 19,
+        "instances": 43,
+        "precision": 0.897,
+        "recall": 0.953,
+        "ap50": 0.983,
+        "ap50_95": 0.746
+      }
+    }
+  }
+}

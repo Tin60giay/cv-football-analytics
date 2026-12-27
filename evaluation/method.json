@@ -1,0 +1,12 @@
+{
+  "iou_threshold": 0.5,
+  "assignment": "class-specific max-cardinality Hungarian matching per frame",
+  "team_mapping": "best global permutation per clip; only matched player boxes",
+  "identity_changes": "consecutive matched frames for same GT player; diagnostic, not official MOT IDSW",
+  "limitations": [
+    "Not HOTA, IDF1, AP or official IDSW",
+    "Team accuracy conditional on a matched detection",
+    "Different output runs may be mixed; no checkpoint hash stored",
+    "GT annotation is not visibility certainty"
+  ]
+}

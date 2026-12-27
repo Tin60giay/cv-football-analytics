@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="vi" data-theme="stadium-night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CV Football · Live YouTube Tracking Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- TOP STUDIO THEME BAR -->
+  <div class="studio-bar" role="region" aria-label="Chọn giao diện bóng đá">
+    <div class="studio-bar-left">
+      <span class="studio-tag">LIVE YOUTUBE TRACKER</span>
+      <span class="studio-note" id="gpuBadge">Đang kết nối GPU...</span>
+    </div>
+    <div class="theme-switcher" role="tablist" aria-label="Bộ nhận diện giao diện">
+      <button type="button" role="tab" class="theme-btn" data-set-theme="turf-chalk">
+        <span class="swatch" style="--sw1:#F2F5F0;--sw2:#0F7A43;--sw3:#E6A800"></span>
+        <span>1. Pitch Turf</span>
+      </button>
+      <button type="button" role="tab" class="theme-btn active" data-set-theme="stadium-night">
+        <span class="swatch" style="--sw1:#07130E;--sw2:#00E676;--sw3:#FFE033"></span>
+        <span>2. Stadium Night</span>
+      </button>
+      <button type="button" role="tab" class="theme-btn" data-set-theme="touchline-led">
+        <span class="swatch" style="--sw1:#0B3D2E;--sw2:#FFB800;--sw3:#22C55E"></span>
+        <span>3. Touchline LED</span>
+      </button>
+      <button type="button" role="tab" class="theme-btn" data-set-theme="tactical-notebook">
+        <span class="swatch" style="--sw1:#FAF9F5;--sw2:#0057D9;--sw3:#D93025"></span>
+        <span>4. Tactical Note</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="shell">
+    <!-- HEADER / BRAND / LIVE SCOREBUG -->
+    <header class="app-header">
+      <div class="brand-wrap">
+        <div class="brand-logo" id="brandLogo" aria-hidden="true"></div>
+        <div class="brand-meta">
+          <div class="brand-name" id="brandName">CV//PITCH</div>
+          <div class="brand-sub" id="brandSub">Stadium Night Broadcast · Live YouTube &amp; MP4 Tracking</div>
+        </div>
+      </div>
+
+      <div class="scorebug">
+        <div class="sb-side sb-a">
+          <span class="sb-bar" id="kitBarA"></span>
+          <span class="sb-lbl">ĐỘI A</span>
+          <span class="sb-count" id="sbTeamA">0</span>
+        </div>
+        <div class="sb-center">
+          <div class="sb-clip"><span class="live-dot" id="liveDot"></span> <span id="sbStatus">CHỜ NGUỒN</span></div>
+          <div class="sb-clock" id="sbClock">00:00.00</div>
+          <div class="sb-fps"><strong id="sbFps">0.0</strong> FPS · <span id="sbDet">—</span></div>
+        </div>
+        <div class="sb-side sb-b">
+          <span class="sb-count" id="sbTeamB">0</span>
+          <span class="sb-lbl">ĐỘI B</span>
+          <span class="sb-bar" id="kitBarB"></span>
+        </div>
+      </div>
+
+      <div class="mode-switch" role="tablist" aria-label="Chế độ tracking">
+        <button type="button" role="tab" class="mode-btn active" data-mode="fast">
+          ⚡ Live Mượt <small>V7 · 960px</small>
+        </button>
+        <button type="button" role="tab" class="mode-btn" data-mode="tactical">
+          🎯 Đầy đủ Minimap <small>V8 + NBJW</small>
+        </button>
+      </div>
+    </header>
+
+    <!-- SOURCE INPUT BAR -->
+    <section class="source-bar" aria-label="Nguồn video đầu vào">
+      <div class="src-input-row">
+        <input type="url" id="ytUrl" placeholder="Dán link YouTube bóng đá (vd: https://www.youtube.com/watch?v=...)" aria-label="Link YouTube">
+        <input type="text" id="startSec" class="start-input" placeholder="Bắt đầu (01:30)" title="Nhập giây (vd: 90) hoặc mm:ss (vd: 01:30)" aria-label="Thời gian bắt đầu">
+        <button type="button" class="ctrl-btn primary" id="btnStartYt">▶ Tracking YouTube</button>
+        <label class="ctrl-btn file-btn" for="fileUpload">📂 File .mp4 dự phòng</label>
+        <input type="file" id="fileUpload" accept="video/*" hidden>
+        <button type="button" class="ctrl-btn" id="btnDemo">⚽ Demo sẵn</button>
+      </div>
+      <div class="src-status-row">
+        <span class="src-msg" id="srcMsg">Sẵn sàng — dán link YouTube, tải file .mp4 hoặc bấm “Demo sẵn” để chạy thử ngay.</span>
+        <div class="src-actions">
+          <button type="button" class="mini-btn" id="btnStepPrev" disabled title="Lùi 1 khung hình (phím ←)">⏮ -1</button>
+          <button type="button" class="mini-btn" id="btnPause" disabled title="Dừng & soi khung hình (Space / click video)">⏸ Dừng soi</button>
+          <button type="button" class="mini-btn" id="btnStepNext" disabled title="Tiến 1 khung hình (phím →)">⏭ +1</button>
+          <button type="button" class="mini-btn" id="btnStop" disabled>■ Dừng</button>
+          <button type="button" class="mini-btn" id="btnRelearn">🔄 Học lại màu áo</button>
+          <button type="button" class="mini-btn" id="btnResetHeat">🧹 Reset Heatmap</button>
+          <label class="chk-inline" title="Bỏ khung cũ khi GPU chậm hơn 25 FPS để luôn bám sát luồng trực tiếp">
+            <input type="checkbox" id="chkDrop" checked> Đồng bộ 1× (bỏ khung trễ)
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE TELEMETRY STRIP -->
+    <section class="telemetry-strip" aria-label="Thông số hiệu năng GPU trực tiếp">
+      <div class="tel-item"><span class="tel-lbl">FPS THỰC</span><strong class="tel-val" id="telFps">0.0</strong></div>
+      <div class="tel-item"><span class="tel-lbl">YOLO</span><strong class="tel-val" id="telYolo">0.0 ms</strong></div>
+      <div class="tel-item"><span class="tel-lbl">GMC + TRACK</span><strong class="tel-val" id="telTrack">0.0 ms</strong></div>
+      <div class="tel-item"><span class="tel-lbl">NBJW HOMO</span><strong class="tel-val" id="telCalib">0.0 ms</strong></div>
+      <div class="tel-item"><span class="tel-lbl">KHUNG / BỎ</span><strong class="tel-val" id="telCount">0 / 0</strong></div>
+      <div class="tel-item"><span class="tel-lbl">CẮT CẢNH</span><strong class="tel-val" id="telCuts">0</strong></div>
+      <div class="tel-item"><span class="tel-lbl">GÓC QUAY</span><strong class="tel-val" id="telView">—</strong></div>
+      <div class="tel-item tel-kits">
+        <span class="tel-lbl">MÀU ÁO HỌC LIVE</span>
+        <div class="kit-swatches" id="kitSwatches">
+          <span class="kit-chip"><i id="swA"></i><span id="swATxt">Đang học</span></span>
+          <span class="kit-chip"><i id="swB"></i><span id="swBTxt">Đang học</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="workspace">
+      <!-- LEFT: LIVE VIDEO + VECTOR OVERLAY -->
+      <section class="video-pane">
+        <div class="pane-head">
+          <span class="fig-label">LIVE FEED · 1280×720</span>
+          <span class="state-badge" id="stateBadge">Chờ luồng</span>
+          <span class="holder-pill" id="holderPill">Chưa rõ người giữ</span>
+        </div>
+
+        <div class="video-stage">
+          <canvas id="stage" width="1280" height="720" title="Click để dừng soi khung / phát tiếp (Space)"></canvas>
+          <div class="stage-flash hidden" id="stageFlash" aria-hidden="true">⏸</div>
+          <div class="stage-empty" id="stageEmpty">
+            <div class="se-spinner hidden" id="stageSpinner" aria-hidden="true"></div>
+            <div class="se-icon" id="stageIcon">⚽</div>
+            <div class="se-title" id="stageTitle">Sẵn sàng Tracking Trực Tiếp trên GPU</div>
+            <div class="se-desc" id="stageDesc">Dán link YouTube bóng đá ở trên, chọn file <code>.mp4</code> dự phòng, hoặc bấm <strong>Demo sẵn</strong> để xem hệ thống bắt cầu thủ, phân đội và đường bóng ngay lập tức.</div>
+          </div>
+          <div class="stage-corner-mark tl"></div>
+          <div class="stage-corner-mark tr"></div>
+          <div class="stage-corner-mark bl"></div>
+          <div class="stage-corner-mark br"></div>
+        </div>
+
+        <div class="inspect-bar hidden" id="inspectBar" role="status">
+          <div class="ib-left">
+            <span class="ib-badge" id="ibBadge">🔍 SOI KHUNG CHÍNH XÁC</span>
+            <span class="ib-summary" id="ibSummary">—</span>
+          </div>
+          <div class="ib-detail" id="ibDetail">Rê chuột hoặc click lên cầu thủ / bóng để xem độ tự tin (conf) &amp; tọa độ sân.</div>
+        </div>
+
+        <div class="layer-toggles" id="videoToggles">
+          <span class="layer-title">LỚP VIDEO</span>
+          <button type="button" class="layer-chip active" data-layer="ball"><i></i>Đường bóng</button>
+          <button type="button" class="layer-chip active" data-layer="zoom"><i></i>Cận cảnh 2×</button>
+          <button type="button" class="layer-chip active" data-layer="spotlight"><i></i>Spotlight</button>
+          <button type="button" class="layer-chip active" data-layer="players"><i></i>Cầu thủ / GK / REF</button>
+          <button type="button" class="layer-chip" data-layer="boxes"><i></i>Hộp BBox</button>
+          <button type="button" class="layer-chip" data-layer="pitchlines"><i></i>📐 Vạch sân (Check H)</button>
+          <button type="button" class="layer-chip" id="btnRawView"><i></i>👁 Xem ảnh gốc</button>
+        </div>
+      </section>
+
+      <!-- RIGHT: TACTICAL MINIMAP + LIVE METRICS + DUAL HEATMAPS -->
+      <aside class="tactics-pane">
+        <div class="pane-head">
+          <span class="fig-label">MINIMAP CHIẾN THUẬT · 105×68M</span>
+          <span class="homo-status" id="homoStatus">Chế độ Live Mượt</span>
+        </div>
+
+        <div class="minimap-toggles">
+          <span class="layer-title">LỚP SÂN</span>
+          <button type="button" class="layer-chip active" data-layer="fov"><i></i>Góc máy FoV</button>
+          <button type="button" class="layer-chip active" data-layer="shape"><i></i>Team Shape</button>
+          <button type="button" class="layer-chip active" data-layer="defline"><i></i>Defensive Line</button>
+          <button type="button" class="layer-chip" data-layer="voronoi"><i></i>Voronoi</button>
+        </div>
+
+        <div class="minimap-wrap">
+          <canvas id="minimap" width="525" height="340"></canvas>
+          <div class="minimap-overlay" id="minimapOverlay">
+            <div class="mo-title">Đang ở chế độ <strong>⚡ Live Mượt</strong></div>
+            <div class="mo-sub">Tạm tắt NBJW Homography để giữ tốc độ cao nhất.</div>
+            <button type="button" class="ctrl-btn primary" id="btnSwitchTactical">🎯 Bật Đầy đủ Minimap (V8 + NBJW)</button>
+          </div>
+        </div>
+
+        <div class="minimap-tools">
+          <button type="button" class="mini-tool-btn" id="btnClearDist">📏 Click 2 cầu thủ trên sân để đo (m)</button>
+          <span class="zone-pill" id="ballZone">Bóng: —</span>
+        </div>
+
+        <table class="tac-table" aria-label="Chỉ số đội hình trực tiếp">
+          <thead>
+            <tr>
+              <th>ĐỘI</th>
+              <th>SL</th>
+              <th>RỘNG</th>
+              <th>SÂU</th>
+              <th>DIỆN TÍCH</th>
+              <th>CỰ LY TÂM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="tac-row-a">
+              <td><span class="team-dot-a"></span> <strong>A</strong></td>
+              <td id="nA">—</td>
+              <td id="wA">—</td>
+              <td id="dA">—</td>
+              <td id="hA">—</td>
+              <td id="centroidDist" rowspan="2" class="cdist-cell">—</td>
+            </tr>
+            <tr class="tac-row-b">
+              <td><span class="team-dot-b"></span> <strong>B</strong></td>
+              <td id="nB">—</td>
+              <td id="wB">—</td>
+              <td id="dB">—</td>
+              <td id="hB">—</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- LIVE DUAL HEATMAPS -->
+        <div class="live-heat-wrap">
+          <div class="lh-head">
+            <span class="fig-label">HEATMAP TÍCH LŨY LIVE</span>
+            <span class="fig-sub">Loại khung &gt; 10 người/đội</span>
+          </div>
+          <div class="dual-heat-grid">
+            <div class="heat-box heat-box-a">
+              <div class="heat-title"><span class="team-dot-a"></span> ĐỘI A</div>
+              <canvas id="heatA" width="260" height="168"></canvas>
+            </div>
+            <div class="heat-box heat-box-b">
+              <div class="heat-title"><span class="team-dot-b"></span> ĐỘI B</div>
+              <canvas id="heatB" width="260" height="168"></canvas>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="app-footer">
+      <div>
+        <strong>Ghi chú kỹ thuật:</strong> Chạy trực tiếp trên GPU local (PyTorch FP16 · 1 detector bắt cả người &amp; bóng · không ReID để tối ưu FPS live). Khi gặp góc quay cận cảnh hoặc cắt cảnh, hệ thống tự reset tracker và tạm ẩn Minimap. Với link YouTube cần đăng nhập/bị chặn khu vực, hãy dùng nút <strong>File .mp4 dự phòng</strong>.
+      </div>
+      <div class="footer-note">CV Football · Local Live Studio</div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+SNGS-051
+       n  votes  share      x  near   edge  central  closest  valid   dist   kit  strong   zone  distinct  score  hit  selected
+id                                                                                                                             
+9    533    7.0   0.01  64.69  0.06  40.31     5.56     0.08    533  40.65  2.25   False  False      True   0.21   27         0
+36   506   21.0   0.04  51.35  0.00  41.77    29.82     0.00    506  49.10  6.86   False  False      True   0.22    0         0
+42   475   20.0   0.04  59.91  0.00  45.09    14.31     0.00    475  46.82  1.00   False  False      True   0.14    0         0
+334  621   17.0   0.03  70.11  0.25  34.89    11.41     0.24    621  44.10  5.11   False  False      True   0.64  151         0
+335  131   11.0   0.08  75.22  0.16  29.78    25.27     0.09    127  39.54  3.35   False  False      True   0.55   12         0
+team     1
+side      
+right  190
+               x                                  y
+             min      median         max     median
+side                                               
+right  98.502625  104.253392  104.685258  39.428232
+team
+0    58.305641
+1    54.830205
+Name: x, dtype: float64
+M170
+       n  votes  share      x  near   edge  central  closest  valid   dist    kit  strong   zone  distinct  score  hit  selected
+id                                                                                                                              
+1    172   10.0   0.06  11.65  0.49  11.65     7.40     0.02    172  14.05   3.95   False  False      True   0.74    1         0
+4    718   72.0   0.10  12.29  0.00  12.29    16.27     0.10    718  20.92   3.61   False  False      True   0.45   72         0
+24   514  242.0   0.47   3.54  0.55   3.54     3.88     0.54    514   4.62  13.66   False  False      True   2.69  268         0
+49   577   10.0   0.02   7.80  0.64   7.80     2.83     0.00    577   8.97   1.37   False  False      True   0.71    1         0
+55   337  319.0   0.95   2.47  0.97   2.47     1.99     0.95    337   3.48  18.45    True   True      True   5.03  321       337
+138   36    7.0   0.19   5.00  1.00   5.00     1.00     0.22     36   5.54   9.96   False  False      True   1.95    6         0
+team   -1.0   1.0
+side             
+left    274   323
+right    71     1
+               x                                y
+             min     median        max     median
+side                                             
+left    0.223621   2.379333   7.210544  35.651855
+right  72.246582  74.144944  76.753219  32.579685
+team
+-1.0    14.724876
+ 0.0    19.398970
+ 1.0    14.798488
+Name: x, dtype: float64
+M116
+      n  votes  share       x  near   edge  central  closest  valid   dist    kit  strong   zone  distinct  score  hit  selected
+id                                                                                                                              
+13  145  145.0   1.00  103.21  1.00   1.79     0.49     0.96    145   1.85  11.83    True   True      True   5.13  144       145
+14  526    2.0   0.00  102.62  0.60   2.38     4.12     0.17    526   4.61  14.15   False  False      True   0.99    1         0
+21  138    9.0   0.07  102.01  1.00   2.99     0.22     0.12    138   3.00   4.96   False  False      True   1.38   11         0
+59  465  392.0   0.84   91.68  0.36  13.32     2.16     0.54    465  13.51  10.66    True  False      True   3.58  401       461
+team  -1.0   0.0   1.0
+side                  
+left    14     2   541
+              x                                 y
+            min     median         max     median
+side                                             
+left  90.159648  92.433711  104.429324  34.364628
+team
+-1.0    102.173927
+ 0.0     82.629386
+ 1.0     85.667424
+Name: x, dtype: float64
+M145
+       n  votes  share      x  near   edge  central  closest  valid   dist    kit  strong   zone  distinct  score  hit  selected
+id                                                                                                                              
+7    272  245.0   0.90   1.76  1.00   1.76     0.63     0.97    272   1.88  39.90    True   True      True   5.18  261       263
+19   297   40.0   0.13   5.70  1.00   5.70     4.92     0.03    297   7.60   2.00   False  False      True   1.46    0         0
+21   314   38.0   0.12  29.07  0.25  29.07     4.89     0.14    271  29.11   4.01   False  False      True   0.82    0         0
+60   138  123.0   0.89  10.32  1.00  10.32     1.87     0.93    138  10.40  42.40    True   True      True   5.10  127       131
+182   78    0.0   0.00   3.69  1.00   3.69     1.62     0.06     78   4.09   4.03   False  False     False   1.12    6         0
+192  109    0.0   0.00  78.66  0.00  26.34     2.73     1.00     52  26.54  26.85   False  False      True   1.38  109         0
+team   -1.0   1.0
+side             
+left     11   383
+right   109     0
+               x                                y
+             min     median        max     median
+side                                             
+left    1.326208   2.149184  11.095141  34.659322
+right  76.920171  78.662231  80.556665  36.730356
+team
+-1.0    21.910393
+ 0.0    14.305243
+ 1.0    13.981215
+Name: x, dtype: float64

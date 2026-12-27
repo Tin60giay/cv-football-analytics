@@ -1,0 +1,36 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+SNGS-033 GMC
+SNGS-052 GMC
+SNGS-091 GMC
+SNGS-033 0
+SNGS-033 100
+SNGS-033 200
+SNGS-033 300
+SNGS-033 400
+SNGS-033 500
+SNGS-033 600
+SNGS-033 700
+SNGS-033 7219
+SNGS-052 0
+SNGS-052 100
+SNGS-052 200
+SNGS-052 300
+SNGS-052 400
+SNGS-052 500
+SNGS-052 600
+SNGS-052 700
+SNGS-052 14146
+SNGS-091 0
+SNGS-091 100
+SNGS-091 200
+SNGS-091 300
+SNGS-091 400
+SNGS-091 500
+SNGS-091 600
+SNGS-091 700
+SNGS-091 12762

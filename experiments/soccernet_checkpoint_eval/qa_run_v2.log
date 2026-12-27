@@ -1,0 +1,92 @@
+[QA] notebook, embedded sources, no-training guard and ALL 1570 label remaps OK
+[prepare] Found 0 extracted sequences and 2 archives; retrieving exact frames...
+[prepare] Ready: ['yolov8x', 'yolo26s', 'yolo26m'] {'val': 1000, 'test': 570} NO TRAIN.
+[QA] actual raw test.zip -> 1570 images/labels + all 2250 demo frames + 3 checkpoints verified
+[preflight] checkpoint OK: yolov8x
+[preflight] checkpoint OK: yolo26s
+[preflight] checkpoint OK: yolo26m
+[preflight] All three checkpoints and video dependencies ready.
+[yolov8x] val: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+Model summary (fused): 112 layers, 68,127,420 parameters, 0 gradients, 257.4 GFLOPs
+WARNING [34m[1mval: [0mSlow image access detected (ping: 0.10.0 ms, read: 30.02.8 MB/s, size: 282.9 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\val... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2 119.7it/s 0.0s
+[34m[1mval: [0mNew cache created: E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\val.cache
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 1/2 1.3it/s 0.2s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 6.3it/s 0.3s
+                   all          2         32      0.538      0.833       0.73      0.375
+Speed: 0.6ms preprocess, 54.0ms inference, 0.0ms loss, 4.3ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolov8x\eval\val[0m
+[yolov8x] test: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+Model summary (fused): 112 layers, 68,127,420 parameters, 0 gradients, 257.4 GFLOPs
+WARNING [34m[1mval: [0mSlow image access detected (ping: 0.10.1 ms, read: 25.84.8 MB/s, size: 231.3 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\test... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2 222.2it/s 0.0s
+[34m[1mval: [0mNew cache created: E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\test.cache
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 15.8it/s 0.1s
+                   all          2         32      0.658      0.917      0.842      0.512
+Speed: 1.2ms preprocess, 34.3ms inference, 0.0ms loss, 1.7ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolov8x\eval\test[0m
+[yolo26s] val: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+YOLO26s summary (fused): 120 layers, 9,466,728 parameters, 0 gradients, 20.8 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 1081.514.2 MB/s, size: 282.9 KB)
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\val.cache... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2  0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 1/2 2.3it/s 0.1s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 11.5it/s 0.2s
+                   all          2         32      0.721      0.497      0.531      0.392
+Speed: 0.6ms preprocess, 56.0ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolo26s\eval\val[0m
+[yolo26s] test: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+YOLO26s summary (fused): 120 layers, 9,466,728 parameters, 0 gradients, 20.8 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 1017.330.7 MB/s, size: 231.3 KB)
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\test.cache... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2  0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 16.3it/s 0.1s
+                   all          2         32      0.407      0.583      0.515      0.376
+Speed: 1.9ms preprocess, 27.9ms inference, 0.0ms loss, 2.8ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolo26s\eval\test[0m
+[yolo26m] val: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+YOLO26m summary (fused): 130 layers, 20,352,536 parameters, 0 gradients, 68.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 1141.7184.6 MB/s, size: 282.9 KB)
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\val.cache... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2  0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 14.9it/s 0.1s
+                   all          2         32      0.485      0.644      0.568      0.312
+Speed: 0.8ms preprocess, 42.4ms inference, 0.0ms loss, 1.2ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolo26m\eval\val[0m
+[yolo26m] test: evaluating 2 images, FP32, batch=1, imgsz=640
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+YOLO26m summary (fused): 130 layers, 20,352,536 parameters, 0 gradients, 68.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 936.2248.5 MB/s, size: 231.3 KB)
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\dataset\labels\test.cache... 2 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2/2  0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 15.9it/s 0.1s
+                   all          2         32      0.286      0.833       0.63      0.332
+Speed: 0.6ms preprocess, 37.0ms inference, 0.0ms loss, 1.6ms postprocess per image
+Results saved to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2\models\yolo26m\eval\test[0m
+[yolo26s] video SNMOT-136: short team calibration
+
+Embedding extraction: 0it [00:00, ?it/s]
+Embedding extraction: 1it [00:00,  2.62it/s]
+Embedding extraction: 1it [00:00,  2.61it/s]
+FutureWarning: 'force_all_finite' was renamed to 'ensure_all_finite' in 1.6 and will be removed in 1.8.
+
+Embedding extraction: 0it [00:00, ?it/s]
+Embedding extraction: 1it [00:00,  2.87it/s]
+Embedding extraction: 1it [00:00,  2.87it/s]
+FutureWarning: 'force_all_finite' was renamed to 'ensure_all_finite' in 1.6 and will be removed in 1.8.
+[yolo26s] saved SNMOT-136_yolo26s_ellipse_ball.mp4; ball detected in 5/5 frames (not recall)
+RESULT ZIP: E:\Github\CVFootball_W1_notebook\project_GPT\experiments\soccernet_checkpoint_eval\qa_run\smoke_v2_results.zip
+[QA] PASS: actual checkpoints, eval, benchmark, team/tracker/ball video, report, ZIP; no weights changed

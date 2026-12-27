@@ -1,0 +1,6 @@
+clip,end,defense,status
+M067,105,1.0,agree
+M103,0,1.0,agree
+M116,105,1.0,agree
+M145,0,1.0,agree
+M170,0,-1.0,ambiguous

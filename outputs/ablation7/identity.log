@@ -1,0 +1,33 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+151
+157
+163
+170
+136
+139
+145
+                     matched_ids  mixed_ids  matched_boxes  minority_boxes  minority_rate
+game model variant                                                                       
+8    11m   basic             152         18          23094            1332       0.057677
+           full               91         30          23421            3772       0.161052
+           selected           77         18          23268            2230       0.095840
+     v7    basic             208         15          22431            1388       0.061879
+           full              116         40          22789            5486       0.240730
+           selected           90         28          22561            2752       0.121980
+     v8    basic             158         14          22891            1418       0.061946
+           full               87         39          23243            4972       0.213914
+           selected           81         20          22989            2509       0.109139
+9    11m   basic             180          9          35177            1870       0.053160
+           full              117         29          35596            4476       0.125744
+           selected           99         29          35495            4880       0.137484
+     v7    basic             232         14          35095            1748       0.049808
+           full              134         34          35331            4932       0.139594
+           selected          111         33          35246            5314       0.150769
+     v8    basic             202         15          35129            1523       0.043354
+           full              129         39          35587            6009       0.168854
+           selected          102         28          35340            4273       0.120911

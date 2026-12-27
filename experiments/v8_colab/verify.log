@@ -1,0 +1,6 @@
+train 10050
+val 1000
+test 570
+main Counter({0: 162533, 2: 15911, 3: 10902, 1: 6428})
+ball Counter({0: 12586})
+archive None 43180

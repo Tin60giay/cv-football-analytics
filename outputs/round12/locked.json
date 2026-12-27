@@ -1,0 +1,18 @@
+{
+  "choice": "multi10",
+  "digest": {
+    "experiments\\round12\\study12.py": "8be5c36657fd680609d0bd1294e1d9c6a55d97b1f32f684e7f31d25f3d48d91c",
+    "experiments\\round12\\trajectory.py": "1c64a6656c07a31cddc2714ca23289663348256b24ad9a5683ff72c658bc06e1",
+    "experiments\\round12\\prepare12.py": "09682462cce2f6cce63d8253ad34b3d8a5b3e1879057be4018208f6b1b6e3f6b",
+    "experiments\\round11\\apply11.py": "976bcbf68c17dc3a8aa860b7d3243befb4796be2227f064b7f4d096768399908",
+    "experiments\\round11\\switches.py": "ed40064b38d0ebe8d18717cec6cc8fa018042939773748ae95920959ee6a500e",
+    "experiments\\round10\\relink.py": "f7608828efb1136262a337eb00a00c1c535be33b1a1819effffd92a2bae5a2d2",
+    "experiments\\round9\\guard.py": "a5542d803abf07842e59212575a55988149d523a2f722a249ef1f8890bdbd25c",
+    "experiments\\round9\\evaluate9.py": "7e3bd333a388b81f64991a36254c99a0fcaeaa1628f0c2a1b653b4d39e348ec2"
+  },
+  "test": [
+    "v_1yHWGw8DH4A_c029",
+    "v_HdiyOtliFiw_c010"
+  ],
+  "criterion": "highest mean IDF1 on 20 development clips excluding game 8"
+}

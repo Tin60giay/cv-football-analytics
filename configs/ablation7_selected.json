@@ -1,0 +1,81 @@
+{
+  "select_on": [
+    151,
+    157,
+    163,
+    170
+  ],
+  "check_on": [
+    136,
+    139,
+    145
+  ],
+  "detector": {
+    "imgsz": 1280,
+    "conf": 0.25,
+    "iou": 0.7,
+    "batch": 10,
+    "precision": "FP16"
+  },
+  "tracker": {
+    "high": 0.3,
+    "low": 0.1,
+    "new": 0.4,
+    "buffer": 50,
+    "match": 0.8,
+    "proximity": 0.5,
+    "appearance_bot": 0.8,
+    "appearance_deep": 0.25,
+    "gta_merge": 0.4
+  },
+  "selected": {
+    "v7": {
+      "code": "C+V",
+      "tracker": "BoT-SORT",
+      "osnet": true,
+      "gta_link": true,
+      "offline_teams": true,
+      "pitch_filter": false,
+      "low_switch": "C+V+P",
+      "max_mota": "A+V",
+      "omit_one_clip": {
+        "151": "C+V",
+        "157": "F+V",
+        "163": "C",
+        "170": "C+V"
+      }
+    },
+    "v8": {
+      "code": "C+V",
+      "tracker": "BoT-SORT",
+      "osnet": true,
+      "gta_link": true,
+      "offline_teams": true,
+      "pitch_filter": false,
+      "low_switch": "A+V",
+      "max_mota": "A+V",
+      "omit_one_clip": {
+        "151": "C+V",
+        "157": "C+V",
+        "163": "C+V",
+        "170": "C+V"
+      }
+    },
+    "11m": {
+      "code": "C+V",
+      "tracker": "BoT-SORT",
+      "osnet": true,
+      "gta_link": true,
+      "offline_teams": true,
+      "pitch_filter": false,
+      "low_switch": "A+V",
+      "max_mota": "C+V",
+      "omit_one_clip": {
+        "151": "C+V",
+        "157": "C+V",
+        "163": "C+V",
+        "170": "C+V"
+      }
+    }
+  }
+}

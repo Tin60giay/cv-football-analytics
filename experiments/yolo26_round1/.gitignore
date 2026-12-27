@@ -1,0 +1,10 @@
+qa_deps/
+qa_run/
+qa_uv/
+qa_official/
+qa_memory1280/
+qa_*_results.zip
+qa_run_results.zip
+qa_*.log
+qa_linux_resolved.txt
+__pycache__/

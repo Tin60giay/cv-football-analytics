@@ -1,0 +1,1210 @@
+{
+  "yolo26s": {
+    "v10": {
+      "val": {
+        "model": "yolo26s",
+        "split": "val",
+        "head": "nms",
+        "imgsz": 1280,
+        "batch": 1,
+        "half": false,
+        "best_sha256": "3fc5d2663f909ce57fb33c09ea89954fa85fcfb60cd588a3647b204d84022be1",
+        "all": {
+          "precision": 0.9537385338501709,
+          "recall": 0.8527092426504155,
+          "ap50": 0.8933852492329056,
+          "ap50_95": 0.669566405509656
+        },
+        "classes": {
+          "ball": {
+            "precision": 0.9357422891811484,
+            "recall": 0.5641025641025641,
+            "ap50": 0.6425625273976734,
+            "ap50_95": 0.35836662170660216
+          },
+          "goalkeeper": {
+            "precision": 0.935560668378138,
+            "recall": 0.9074403598611397,
+            "ap50": 0.9536547186932849,
+            "ap50_95": 0.7799281366213944
+          },
+          "player": {
+            "precision": 0.9841009570606928,
+            "recall": 0.9788980070339977,
+            "ap50": 0.992417950825364,
+            "ap50_95": 0.8416437348956723
+          },
+          "referee": {
+            "precision": 0.9595502207807046,
+            "recall": 0.9603960396039604,
+            "ap50": 0.9849058000153,
+            "ap50_95": 0.6983271288149548
+          }
+        },
+        "ultralytics_speed_ms": {
+          "preprocess": 2.8814901162086457,
+          "inference": 26.34777953498151,
+          "loss": 0.009858139555733433,
+          "postprocess": 1.370539139464009
+        },
+        "seconds": 7.219808101654053,
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            26.0,
+            0.0,
+            0.0,
+            0.0,
+            472.0
+          ],
+          [
+            1.0,
+            18.0,
+            38.0,
+            5.0,
+            100.0
+          ],
+          [
+            1.0,
+            13.0,
+            773.0,
+            41.0,
+            482.0
+          ],
+          [
+            0.0,
+            0.0,
+            37.0,
+            55.0,
+            375.0
+          ],
+          [
+            11.0,
+            1.0,
+            5.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are the evaluator-selected operating point, not video-threshold error rates."
+      },
+      "test": {
+        "model": "yolo26s",
+        "split": "test",
+        "head": "nms",
+        "imgsz": 1280,
+        "batch": 1,
+        "half": false,
+        "best_sha256": "3fc5d2663f909ce57fb33c09ea89954fa85fcfb60cd588a3647b204d84022be1",
+        "all": {
+          "precision": 0.876251599076036,
+          "recall": 0.8579926965955358,
+          "ap50": 0.8727177876149902,
+          "ap50_95": 0.6563870619292465
+        },
+        "classes": {
+          "ball": {
+            "precision": 0.9041702612873849,
+            "recall": 0.525484930089574,
+            "ap50": 0.5996489104116223,
+            "ap50_95": 0.29558668015027634
+          },
+          "goalkeeper": {
+            "precision": 0.8147870209027528,
+            "recall": 1.0,
+            "ap50": 0.9286666666666668,
+            "ap50_95": 0.798925641025641
+          },
+          "player": {
+            "precision": 0.9602777958099125,
+            "recall": 0.9762532981530343,
+            "ap50": 0.9907247443945111,
+            "ap50_95": 0.8415240531204813
+          },
+          "referee": {
+            "precision": 0.8257713183040936,
+            "recall": 0.9302325581395349,
+            "ap50": 0.971830828987161,
+            "ap50_95": 0.6895118734205874
+          }
+        },
+        "ultralytics_speed_ms": {
+          "preprocess": 2.6152430526915276,
+          "inference": 31.318073789550816,
+          "loss": 0.013333315779929859,
+          "postprocess": 1.648454947347713
+        },
+        "seconds": 3.9492337703704834,
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            13.0,
+            0.0,
+            0.0,
+            0.0,
+            237.0
+          ],
+          [
+            0.0,
+            8.0,
+            14.0,
+            1.0,
+            35.0
+          ],
+          [
+            0.0,
+            6.0,
+            342.0,
+            13.0,
+            235.0
+          ],
+          [
+            0.0,
+            0.0,
+            21.0,
+            29.0,
+            166.0
+          ],
+          [
+            5.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are the evaluator-selected operating point, not video-threshold error rates."
+      }
+    },
+    "soccernet": {
+      "val": {
+        "model": "yolo26s",
+        "split": "val",
+        "interpretation": "validation_game9",
+        "best_sha256": "3fc5d2663f909ce57fb33c09ea89954fa85fcfb60cd588a3647b204d84022be1",
+        "config": {
+          "input_root": "/kaggle/input",
+          "model_paths": {
+            "yolo26m": "/kaggle/input/models/tun1kit/yolo26m-fuutbull/pytorch/default/1",
+            "yolo26s": "/kaggle/input/models/tun1kit/yolo26s-fuutbull/pytorch/default/1",
+            "yolov8x": null
+          },
+          "imgsz": 1280,
+          "workers": 2,
+          "seed": 42,
+          "evaluation_protocol_version": 1,
+          "make_videos": true,
+          "video_seconds": 30,
+          "videos": [
+            "SNMOT-136",
+            "SNMOT-139",
+            "SNMOT-145"
+          ],
+          "output_max_width": 1280,
+          "video_head": "nms",
+          "inference_half": true,
+          "person_conf": 0.25,
+          "ball_conf": 0.15,
+          "warmup_frames": 10,
+          "benchmark_frames": 120,
+          "calibration_seconds": 15,
+          "calibration_sample_frames": 12,
+          "calibration_max_crops": 300,
+          "team_refresh_frames": 50
+        },
+        "head": "nms",
+        "classes": {
+          "ball": {
+            "precision": 0.2095429338406531,
+            "recall": 0.25363825363825365,
+            "ap50": 0.11857298503651496,
+            "ap50_95": 0.03530994617975091
+          },
+          "goalkeeper": {
+            "precision": 0.7403557409820503,
+            "recall": 0.5293103448275862,
+            "ap50": 0.6270939950611797,
+            "ap50_95": 0.3384814466713388
+          },
+          "player": {
+            "precision": 0.8007366954503911,
+            "recall": 0.9006687946496428,
+            "ap50": 0.845656308230524,
+            "ap50_95": 0.45833223480574325
+          },
+          "referee": {
+            "precision": 0.5304304821595903,
+            "recall": 0.34264305177111715,
+            "ap50": 0.3663494831562508,
+            "ap50_95": 0.16894540417120682
+          }
+        },
+        "all": {
+          "precision": 0.5702664631081712,
+          "recall": 0.5065651112216499,
+          "ap50": 0.4894181928711174,
+          "ap50_95": 0.2502672579570099
+        },
+        "seconds": 36.43520082700002,
+        "speed_ms": {
+          "preprocess": 2.0587617850013658,
+          "inference": 18.043724147998432,
+          "loss": 0.008469192001598458,
+          "postprocess": 1.1103247570000576
+        },
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            361.0,
+            0.0,
+            10.0,
+            1.0,
+            15982.0
+          ],
+          [
+            2.0,
+            228.0,
+            790.0,
+            192.0,
+            3244.0
+          ],
+          [
+            86.0,
+            289.0,
+            9658.0,
+            612.0,
+            27574.0
+          ],
+          [
+            0.0,
+            30.0,
+            2221.0,
+            578.0,
+            7112.0
+          ],
+          [
+            513.0,
+            33.0,
+            479.0,
+            85.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are evaluator-selected operating point. No training. Same runtime and evaluation settings for all models."
+      },
+      "test": {
+        "model": "yolo26s",
+        "split": "test",
+        "interpretation": "regression_game8_not_blind_final_test",
+        "best_sha256": "3fc5d2663f909ce57fb33c09ea89954fa85fcfb60cd588a3647b204d84022be1",
+        "config": {
+          "input_root": "/kaggle/input",
+          "model_paths": {
+            "yolo26m": "/kaggle/input/models/tun1kit/yolo26m-fuutbull/pytorch/default/1",
+            "yolo26s": "/kaggle/input/models/tun1kit/yolo26s-fuutbull/pytorch/default/1",
+            "yolov8x": null
+          },
+          "imgsz": 1280,
+          "workers": 2,
+          "seed": 42,
+          "evaluation_protocol_version": 1,
+          "make_videos": true,
+          "video_seconds": 30,
+          "videos": [
+            "SNMOT-136",
+            "SNMOT-139",
+            "SNMOT-145"
+          ],
+          "output_max_width": 1280,
+          "video_head": "nms",
+          "inference_half": true,
+          "person_conf": 0.25,
+          "ball_conf": 0.15,
+          "warmup_frames": 10,
+          "benchmark_frames": 120,
+          "calibration_seconds": 15,
+          "calibration_sample_frames": 12,
+          "calibration_max_crops": 300,
+          "team_refresh_frames": 50
+        },
+        "head": "nms",
+        "classes": {
+          "ball": {
+            "precision": 0.30586313412718735,
+            "recall": 0.25996872721721787,
+            "ap50": 0.12569669274344036,
+            "ap50_95": 0.032390701714979285
+          },
+          "goalkeeper": {
+            "precision": 0.6931889916018144,
+            "recall": 0.24381949090729585,
+            "ap50": 0.3268522345159235,
+            "ap50_95": 0.13982408329602333
+          },
+          "player": {
+            "precision": 0.7299864086182305,
+            "recall": 0.8215360253365004,
+            "ap50": 0.776238292930536,
+            "ap50_95": 0.4184791244297495
+          },
+          "referee": {
+            "precision": 0.5249152751855064,
+            "recall": 0.4975845410628019,
+            "ap50": 0.48462878531510073,
+            "ap50_95": 0.24628304278299526
+          }
+        },
+        "all": {
+          "precision": 0.5634884523831847,
+          "recall": 0.455727196130954,
+          "ap50": 0.4283540013762502,
+          "ap50_95": 0.2092442380559368
+        },
+        "seconds": 20.42883534200007,
+        "speed_ms": {
+          "preprocess": 2.104492052629475,
+          "inference": 18.695017645610765,
+          "loss": 0.01085638245927967,
+          "postprocess": 1.236800892977778
+        },
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            165.0,
+            0.0,
+            8.0,
+            0.0,
+            8986.0
+          ],
+          [
+            0.0,
+            77.0,
+            267.0,
+            60.0,
+            1541.0
+          ],
+          [
+            73.0,
+            120.0,
+            4573.0,
+            233.0,
+            21171.0
+          ],
+          [
+            0.0,
+            48.0,
+            957.0,
+            267.0,
+            3763.0
+          ],
+          [
+            301.0,
+            33.0,
+            510.0,
+            61.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are evaluator-selected operating point. No training. Same runtime and evaluation settings for all models."
+      }
+    },
+    "tracking_diagnostic": {
+      "model": "yolo26s",
+      "idf1": 0.4520448941416546,
+      "idp": 0.5361536910044373,
+      "idr": 0.39074672938409527,
+      "mota": 0.6454137880346906,
+      "precision": 0.9510891488503429,
+      "recall": 0.6931500808466853,
+      "num_switches": 329.0,
+      "num_fragmentations": 737.0,
+      "num_unique_objects": 66.0,
+      "num_objects": 27212.0,
+      "num_predictions": 19832.0,
+      "idtp": 10633.0,
+      "idfp": 9199.0,
+      "idfn": 16579.0,
+      "scope": "Supplementary motmetrics 1.4.0 all-human tracking diagnostic on three known regression clips (2250 frames). Player/GK/ref merged; ball excluded. Clipped GT, degenerate boxes <=1 pixel dropped; CSV output thresholds person .25, ByteTrack min3; IoU >=.5. Not official SoccerNet HOTA/protocol and not an untouched test. IDs need only be consistent inside each clip."
+    },
+    "benchmark": {
+      "model": "yolo26s",
+      "head": "nms",
+      "batch": 1,
+      "quantize": 16,
+      "frames": 120,
+      "imgsz": 1280,
+      "detector_fps": 60.01344505214106,
+      "latency_mean_ms": 16.66293276666882,
+      "latency_p95_ms": 17.920788800000764,
+      "peak_allocated_vram_bytes": 103964160,
+      "latencies_ms": [
+        20.61126500007049,
+        16.820536999944125,
+        16.478579999898102,
+        16.599368000015602,
+        16.58232800002679,
+        16.373898000097142,
+        17.008273000101326,
+        16.166172999987793,
+        18.46538799998143,
+        16.55534799999714,
+        16.841632999899048,
+        17.914958000005754,
+        19.05832600004942,
+        17.571299999985968,
+        16.78961999994044,
+        17.832590000011805,
+        16.918994999969073,
+        17.654211000035502,
+        16.257610000025124,
+        18.432136000001265,
+        16.884436999930585,
+        16.799273000060566,
+        16.696465999984866,
+        16.286352000065563,
+        16.682395999964683,
+        16.38221500002146,
+        16.375912000057724,
+        16.40962099997978,
+        16.6618920000019,
+        16.42154799992568,
+        15.98980300002495,
+        17.088272999899345,
+        16.4077349999161,
+        16.168866999919373,
+        16.267079999920497,
+        17.245286999923337,
+        16.326944000070398,
+        16.372896999996556,
+        16.280785000049036,
+        16.280962999985604,
+        16.319641999984924,
+        16.211898000051406,
+        16.404491999992388,
+        16.52548200002002,
+        16.146310000067388,
+        16.56313399996634,
+        18.692540000074587,
+        17.757487000039873,
+        17.559871999992538,
+        17.528417999983503,
+        17.749324999954297,
+        17.33819800006131,
+        17.2508039999002,
+        18.03157399990596,
+        16.651601000035043,
+        17.056222000064736,
+        16.29405599999245,
+        16.851630000019213,
+        16.428082000061295,
+        16.282053000054475,
+        17.77923199995257,
+        16.132315999925595,
+        16.320913000072323,
+        16.60806400002457,
+        16.314253000018653,
+        16.425068999978976,
+        16.69188200003191,
+        16.864230999999563,
+        16.988040000001092,
+        16.199554000081662,
+        16.0393109999859,
+        16.681008999967162,
+        16.48372800002562,
+        16.40726400000858,
+        16.04200999997829,
+        16.034845000035602,
+        16.133770000010372,
+        16.218857000012576,
+        16.635308999980225,
+        16.560628999968685,
+        16.545627000027707,
+        17.85480799992456,
+        15.994230000046628,
+        16.2886250000156,
+        16.185551000035048,
+        15.893806000008226,
+        16.107756999986123,
+        16.527435000057267,
+        16.255838000006406,
+        16.199850000020888,
+        16.09022599996024,
+        16.15696100009245,
+        16.584415000011177,
+        16.826979000029496,
+        16.2134759999617,
+        16.613641999924766,
+        16.43537400002515,
+        16.127375999985816,
+        16.747097999996186,
+        16.198888000076295,
+        16.41678500004673,
+        15.995251000049393,
+        16.262880999988738,
+        16.110303000004933,
+        16.246875999968324,
+        16.718298000000686,
+        16.446816999973635,
+        16.530328000044392,
+        16.159603000005518,
+        16.158609000058277,
+        17.17740499998399,
+        16.124527999977545,
+        16.39668600000732,
+        16.443183999967914,
+        16.03946000000178,
+        15.937805000021399,
+        16.220833000033963,
+        15.979839999999967,
+        16.01182699994297,
+        16.162261999966177
+      ],
+      "runtime": {
+        "visible_devices": "0",
+        "cuda_available": true,
+        "torch": "2.6.0+cu124",
+        "ultralytics": "8.4.174",
+        "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+        "gpu": "Tesla T4",
+        "gpu_vram_bytes": 15636037632
+      },
+      "scope": "Sequential one GPU. Predict incl preprocessing/postprocessing and output transfer; excludes decode, tracking, teams, drawing, encoding."
+    }
+  },
+  "yolo26m": {
+    "v10": {
+      "val": {
+        "model": "yolo26m",
+        "split": "val",
+        "head": "nms",
+        "imgsz": 1280,
+        "batch": 1,
+        "half": false,
+        "best_sha256": "f0d54e5e6a8482adf014b740638c36a5a06aeb68e4c7a78c146e9ff609d3cd84",
+        "all": {
+          "precision": 0.9742455806424202,
+          "recall": 0.8530869887979706,
+          "ap50": 0.8959279341643548,
+          "ap50_95": 0.6865649725256473
+        },
+        "classes": {
+          "ball": {
+            "precision": 1.0,
+            "recall": 0.5831272537971576,
+            "ap50": 0.6653374349228007,
+            "ap50_95": 0.3618043763386303
+          },
+          "goalkeeper": {
+            "precision": 0.9354005541976473,
+            "recall": 0.9050393031845639,
+            "ap50": 0.9430996204933587,
+            "ap50_95": 0.7946177023236797
+          },
+          "player": {
+            "precision": 0.9868284125405197,
+            "recall": 0.9835873388042204,
+            "ap50": 0.9939017147845884,
+            "ap50_95": 0.8443526020725229
+          },
+          "referee": {
+            "precision": 0.9747533558315137,
+            "recall": 0.9405940594059405,
+            "ap50": 0.9813729664566709,
+            "ap50_95": 0.7454852093677562
+          }
+        },
+        "ultralytics_speed_ms": {
+          "preprocess": 2.988620511745847,
+          "inference": 51.80680181392956,
+          "loss": 0.008694302376297432,
+          "postprocess": 1.3104416279401088
+        },
+        "seconds": 8.455050706863403,
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            23.0,
+            0.0,
+            3.0,
+            0.0,
+            473.0
+          ],
+          [
+            1.0,
+            19.0,
+            10.0,
+            6.0,
+            72.0
+          ],
+          [
+            6.0,
+            11.0,
+            823.0,
+            32.0,
+            319.0
+          ],
+          [
+            0.0,
+            1.0,
+            13.0,
+            63.0,
+            164.0
+          ],
+          [
+            9.0,
+            1.0,
+            4.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are the evaluator-selected operating point, not video-threshold error rates."
+      },
+      "test": {
+        "model": "yolo26m",
+        "split": "test",
+        "head": "nms",
+        "imgsz": 1280,
+        "batch": 1,
+        "half": false,
+        "best_sha256": "f0d54e5e6a8482adf014b740638c36a5a06aeb68e4c7a78c146e9ff609d3cd84",
+        "all": {
+          "precision": 0.9367134131381635,
+          "recall": 0.8729907831112385,
+          "ap50": 0.8840485889502608,
+          "ap50_95": 0.6692564858331783
+        },
+        "classes": {
+          "ball": {
+            "precision": 0.9015696936267965,
+            "recall": 0.5555555555555556,
+            "ap50": 0.602832512315271,
+            "ap50_95": 0.3030835741652983
+          },
+          "goalkeeper": {
+            "precision": 0.9104228614187257,
+            "recall": 1.0,
+            "ap50": 0.9763333333333333,
+            "ap50_95": 0.8266435897435898
+          },
+          "player": {
+            "precision": 0.9814322330635835,
+            "recall": 0.9841688654353562,
+            "ap50": 0.9927148402715543,
+            "ap50_95": 0.8592508869584764
+          },
+          "referee": {
+            "precision": 0.953428864443548,
+            "recall": 0.9522387114540418,
+            "ap50": 0.9643136698808848,
+            "ap50_95": 0.6880478924653494
+          }
+        },
+        "ultralytics_speed_ms": {
+          "preprocess": 4.912969578885838,
+          "inference": 53.826233789502446,
+          "loss": 0.008790157919161415,
+          "postprocess": 1.3913425788670888
+        },
+        "seconds": 4.521234035491943,
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            10.0,
+            1.0,
+            0.0,
+            0.0,
+            231.0
+          ],
+          [
+            0.0,
+            6.0,
+            2.0,
+            4.0,
+            29.0
+          ],
+          [
+            3.0,
+            7.0,
+            367.0,
+            14.0,
+            125.0
+          ],
+          [
+            0.0,
+            0.0,
+            8.0,
+            25.0,
+            68.0
+          ],
+          [
+            5.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are the evaluator-selected operating point, not video-threshold error rates."
+      }
+    },
+    "soccernet": {
+      "val": {
+        "model": "yolo26m",
+        "split": "val",
+        "interpretation": "validation_game9",
+        "best_sha256": "f0d54e5e6a8482adf014b740638c36a5a06aeb68e4c7a78c146e9ff609d3cd84",
+        "config": {
+          "input_root": "/kaggle/input",
+          "model_paths": {
+            "yolo26m": "/kaggle/input/models/tun1kit/yolo26m-fuutbull/pytorch/default/1",
+            "yolo26s": "/kaggle/input/models/tun1kit/yolo26s-fuutbull/pytorch/default/1",
+            "yolov8x": null
+          },
+          "imgsz": 1280,
+          "workers": 2,
+          "seed": 42,
+          "evaluation_protocol_version": 1,
+          "make_videos": true,
+          "video_seconds": 30,
+          "videos": [
+            "SNMOT-136",
+            "SNMOT-139",
+            "SNMOT-145"
+          ],
+          "output_max_width": 1280,
+          "video_head": "nms",
+          "inference_half": true,
+          "person_conf": 0.25,
+          "ball_conf": 0.15,
+          "warmup_frames": 10,
+          "benchmark_frames": 120,
+          "calibration_seconds": 15,
+          "calibration_sample_frames": 12,
+          "calibration_max_crops": 300,
+          "team_refresh_frames": 50
+        },
+        "head": "nms",
+        "classes": {
+          "ball": {
+            "precision": 0.25608541642940985,
+            "recall": 0.24012474012474014,
+            "ap50": 0.11904583231993271,
+            "ap50_95": 0.031080652967041746
+          },
+          "goalkeeper": {
+            "precision": 0.7244153732147387,
+            "recall": 0.5655172413793104,
+            "ap50": 0.6377347575198379,
+            "ap50_95": 0.34245961397554037
+          },
+          "player": {
+            "precision": 0.7736703581535919,
+            "recall": 0.8479252165982673,
+            "ap50": 0.828015402303278,
+            "ap50_95": 0.44192886479203064
+          },
+          "referee": {
+            "precision": 0.37619221320319235,
+            "recall": 0.3814713896457766,
+            "ap50": 0.2987200899459323,
+            "ap50_95": 0.14115151956411315
+          }
+        },
+        "all": {
+          "precision": 0.5325908402502332,
+          "recall": 0.5087596469370236,
+          "ap50": 0.47087902052224523,
+          "ap50_95": 0.23915516282468147
+        },
+        "seconds": 73.67413508299978,
+        "speed_ms": {
+          "preprocess": 2.1029015440051353,
+          "inference": 59.64486617700504,
+          "loss": 0.008146763000922874,
+          "postprocess": 1.1052891109989105
+        },
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            310.0,
+            0.0,
+            3.0,
+            0.0,
+            13224.0
+          ],
+          [
+            5.0,
+            219.0,
+            455.0,
+            213.0,
+            2549.0
+          ],
+          [
+            138.0,
+            246.0,
+            9994.0,
+            632.0,
+            20076.0
+          ],
+          [
+            4.0,
+            66.0,
+            2045.0,
+            519.0,
+            6232.0
+          ],
+          [
+            505.0,
+            49.0,
+            661.0,
+            104.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are evaluator-selected operating point. No training. Same runtime and evaluation settings for all models."
+      },
+      "test": {
+        "model": "yolo26m",
+        "split": "test",
+        "interpretation": "regression_game8_not_blind_final_test",
+        "best_sha256": "f0d54e5e6a8482adf014b740638c36a5a06aeb68e4c7a78c146e9ff609d3cd84",
+        "config": {
+          "input_root": "/kaggle/input",
+          "model_paths": {
+            "yolo26m": "/kaggle/input/models/tun1kit/yolo26m-fuutbull/pytorch/default/1",
+            "yolo26s": "/kaggle/input/models/tun1kit/yolo26s-fuutbull/pytorch/default/1",
+            "yolov8x": null
+          },
+          "imgsz": 1280,
+          "workers": 2,
+          "seed": 42,
+          "evaluation_protocol_version": 1,
+          "make_videos": true,
+          "video_seconds": 30,
+          "videos": [
+            "SNMOT-136",
+            "SNMOT-139",
+            "SNMOT-145"
+          ],
+          "output_max_width": 1280,
+          "video_head": "nms",
+          "inference_half": true,
+          "person_conf": 0.25,
+          "ball_conf": 0.15,
+          "warmup_frames": 10,
+          "benchmark_frames": 120,
+          "calibration_seconds": 15,
+          "calibration_sample_frames": 12,
+          "calibration_max_crops": 300,
+          "team_refresh_frames": 50
+        },
+        "head": "nms",
+        "classes": {
+          "ball": {
+            "precision": 0.3945535963602107,
+            "recall": 0.18552875695732837,
+            "ap50": 0.13911926468279043,
+            "ap50_95": 0.0327382425400478
+          },
+          "goalkeeper": {
+            "precision": 0.6706892657674463,
+            "recall": 0.31654676258992803,
+            "ap50": 0.40713004663901253,
+            "ap50_95": 0.1833337318318796
+          },
+          "player": {
+            "precision": 0.7438566163837329,
+            "recall": 0.744525514079017,
+            "ap50": 0.734186225831245,
+            "ap50_95": 0.39117782236340737
+          },
+          "referee": {
+            "precision": 0.4636151256122574,
+            "recall": 0.5652173913043478,
+            "ap50": 0.47001915191555266,
+            "ap50_95": 0.25529270916161595
+          }
+        },
+        "all": {
+          "precision": 0.5681786510309118,
+          "recall": 0.45295460623265527,
+          "ap50": 0.4376136722671502,
+          "ap50_95": 0.2156356264742377
+        },
+        "seconds": 44.097784764999915,
+        "speed_ms": {
+          "preprocess": 2.092130475441815,
+          "inference": 60.97125834911933,
+          "loss": 0.00810226491075969,
+          "postprocess": 1.1343621052614443
+        },
+        "runtime": {
+          "visible_devices": "0",
+          "cuda_available": true,
+          "torch": "2.6.0+cu124",
+          "ultralytics": "8.4.174",
+          "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+          "gpu": "Tesla T4",
+          "gpu_vram_bytes": 15636037632
+        },
+        "confusion_matrix": [
+          [
+            144.0,
+            0.0,
+            3.0,
+            0.0,
+            6594.0
+          ],
+          [
+            1.0,
+            91.0,
+            119.0,
+            107.0,
+            1142.0
+          ],
+          [
+            93.0,
+            73.0,
+            4555.0,
+            215.0,
+            11284.0
+          ],
+          [
+            0.0,
+            49.0,
+            933.0,
+            226.0,
+            2844.0
+          ],
+          [
+            301.0,
+            65.0,
+            705.0,
+            73.0,
+            0.0
+          ]
+        ],
+        "note": "P/R are evaluator-selected operating point. No training. Same runtime and evaluation settings for all models."
+      }
+    },
+    "tracking_diagnostic": {
+      "model": "yolo26m",
+      "idf1": 0.4440420801723545,
+      "idp": 0.589987209939704,
+      "idr": 0.35598265471115687,
+      "mota": 0.5482507717183596,
+      "precision": 0.9613252938668616,
+      "recall": 0.5800382184330443,
+      "num_switches": 230.0,
+      "num_fragmentations": 757.0,
+      "num_unique_objects": 66.0,
+      "num_objects": 27212.0,
+      "num_predictions": 16419.0,
+      "idtp": 9687.0,
+      "idfp": 6732.0,
+      "idfn": 17525.0,
+      "scope": "Supplementary motmetrics 1.4.0 all-human tracking diagnostic on three known regression clips (2250 frames). Player/GK/ref merged; ball excluded. Clipped GT, degenerate boxes <=1 pixel dropped; CSV output thresholds person .25, ByteTrack min3; IoU >=.5. Not official SoccerNet HOTA/protocol and not an untouched test. IDs need only be consistent inside each clip."
+    },
+    "benchmark": {
+      "model": "yolo26m",
+      "head": "nms",
+      "batch": 1,
+      "quantize": 16,
+      "frames": 120,
+      "imgsz": 1280,
+      "detector_fps": 40.68159674803352,
+      "latency_mean_ms": 24.581139383334023,
+      "latency_p95_ms": 25.65832830001682,
+      "peak_allocated_vram_bytes": 172259840,
+      "latencies_ms": [
+        25.30784399982622,
+        24.39079100008712,
+        25.187478000134433,
+        24.526094000066223,
+        23.770319000050222,
+        23.94799800003966,
+        25.57855500003825,
+        24.40181199995095,
+        23.844879000080255,
+        24.53933100014183,
+        24.951991000079943,
+        23.680189000060636,
+        23.961426000141728,
+        25.249202999930276,
+        24.48942400019405,
+        23.806747000207906,
+        24.037616999976308,
+        24.610872000039308,
+        24.045334999982515,
+        23.972712999920986,
+        25.152369999887014,
+        24.790418000065984,
+        23.94052299996474,
+        24.32954999994763,
+        24.883774000045378,
+        24.349067000002833,
+        23.349917000132336,
+        25.60896399995727,
+        24.398313000119742,
+        23.49040099988997,
+        23.945182000034038,
+        25.13562100011768,
+        24.061990000063815,
+        24.340959000028306,
+        24.792735000119137,
+        25.477192999915133,
+        24.321615000189922,
+        23.522218999914912,
+        25.190564000013183,
+        25.116040999819234,
+        24.237367000068843,
+        23.84015500001624,
+        23.765052999806358,
+        25.258987999905003,
+        24.4800129999021,
+        24.44906699997773,
+        31.233712000130254,
+        24.837088999902335,
+        23.938509999879898,
+        25.00571999985368,
+        24.09501400006775,
+        24.19393799982572,
+        24.529708000045503,
+        24.918364000086513,
+        23.97351699983119,
+        24.224753999988025,
+        25.1493709999977,
+        24.49095000019952,
+        23.1992229998923,
+        24.521986999843648,
+        24.60309100001723,
+        23.78779100013162,
+        23.88393699993685,
+        25.779762999945888,
+        24.752110000008543,
+        23.567026000137048,
+        24.715842999967208,
+        26.09860799998387,
+        24.268184999982623,
+        23.65248299997802,
+        24.87971400000788,
+        25.04855300003328,
+        23.870133000173155,
+        24.03065799990145,
+        25.256415999820092,
+        24.00240300016776,
+        23.77617399997689,
+        25.1764679999269,
+        24.68204800015883,
+        23.588617000086742,
+        24.19577999989997,
+        24.81732799992642,
+        24.06460799988963,
+        23.884706999979244,
+        24.920590000192533,
+        24.11607599992749,
+        23.710193999932017,
+        24.795298000071853,
+        25.543411999933596,
+        24.3160939999143,
+        24.1310879998764,
+        24.329877000127453,
+        24.854779999941456,
+        24.006699999972625,
+        24.456483999983902,
+        25.891564999938055,
+        24.467902999958824,
+        24.794497000129923,
+        25.930833000074927,
+        25.223895000181074,
+        23.60360799980299,
+        24.858924000000115,
+        24.651818999927855,
+        23.96139999996194,
+        25.651937000020553,
+        25.5993219998345,
+        24.72174200011068,
+        24.481980999780717,
+        26.082016999907864,
+        24.716328000067733,
+        24.600742999837166,
+        25.557403999982853,
+        24.965070000007472,
+        23.456009000028644,
+        24.616760999833787,
+        25.200914000151897,
+        24.164024000128848,
+        24.544393000041964,
+        24.935851999998704,
+        24.654214000065622
+      ],
+      "runtime": {
+        "visible_devices": "0",
+        "cuda_available": true,
+        "torch": "2.6.0+cu124",
+        "ultralytics": "8.4.174",
+        "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+        "gpu": "Tesla T4",
+        "gpu_vram_bytes": 15636037632
+      },
+      "scope": "Sequential one GPU. Predict incl preprocessing/postprocessing and output transfer; excludes decode, tracking, teams, drawing, encoding."
+    }
+  }
+}

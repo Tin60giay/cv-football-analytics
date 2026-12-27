@@ -1,0 +1,8 @@
+clip,frame,id_a,id_b,gt_a_before,gt_b_before,gt_a_after,gt_b_after,verdict
+SNGS-052,342,19,20,,21,,,unclear
+M170,730,34,212,17.0,1,1.0,17.0,correct
+M139,545,9,17,6.0,15,6.0,15.0,false
+M145,285,13,19,6.0,16,,16.0,unclear
+M067,244,12,17,18.0,16,16.0,18.0,correct
+M103,127,11,27,4.0,1,1.0,4.0,correct
+F_20220220_1_1710_1740,185,53,348,11.0,20,,,unclear

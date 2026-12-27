@@ -1,0 +1,12 @@
+M completed, skipping
+{'tag': 'P2', 'sample': 'val', 'frames': 8, 'read_inference_fps': 2.0565406256622194, 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU', 'sha': '61dc49b47658e121a038cc948fcf0ce352e8b2e2d75ba5ad69ca543d13c40ad4', 'ball_AP50': 0.0, 'ball_AP50_95': 0.0, 'mAP50_95': 0.0}
+{'tag': 'P2', 'sample': 'test', 'frames': 8, 'read_inference_fps': 32.33667654148662, 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU', 'sha': '5358aed84000a9525156f2b324259afeaa6df4c89111146ef69f7dbc9183150d', 'ball_AP50': 0.0, 'ball_AP50_95': 0.0, 'mAP50_95': 0.0}
+{'tag': 'P2', 'sample': 'SNMOT-151', 'frames': 24, 'read_inference_fps': 31.018528271567707, 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU', 'sha': '4ee865a8c05d668ec3978e63e697e4d3f4713dce52621e7fd3cb02eee1a912f4'}
+{'tag': 'P2', 'sample': 'SNMOT-136', 'frames': 24, 'read_inference_fps': 34.44586788801543, 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU', 'sha': '12f36145c8dbd90daef5060b6af208fb29ce127995c425a49755f669790f7c53'}
+BoT M SNMOT-151 0 0.7
+BoT M SNMOT-136 0 0.6
+Deep M SNMOT-151 0 0.3
+Deep M SNMOT-136 0 0.3
+VAL selection ['V7', 'V7', 'M', 'V7gate']
+M resume ok
+P2 resume ok

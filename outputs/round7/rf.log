@@ -1,0 +1,16 @@
+cls            goalkeeper  player  referee
+visual_review                             
+goalkeeper              9       0        0
+player                  0     194        1
+referee                 0       0       13
+unclear                 0       3        9
+     crop  frame  track         cls  team
+1     0.1     37     25  goalkeeper   1.0
+25    1.1    112     25  goalkeeper   1.0
+48    2.0    187     25  goalkeeper   1.0
+136  5.21    412    145  goalkeeper   0.0
+160  6.21    487    145  goalkeeper   0.0
+182  7.20    562    145  goalkeeper   0.0
+204  8.20    637    145  goalkeeper   0.0
+206   9.0    712     25  goalkeeper   1.0
+228  9.22    712    145  goalkeeper   0.0

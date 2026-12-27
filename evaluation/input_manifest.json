@@ -1,0 +1,42 @@
+{
+  "04_train_only_kaggle.ipynb": {
+    "bytes": 26307,
+    "sha256": "bc5c7b7a27fc4d20df7213ca5101232342bbb18ea493135e28c7328b8ee2d350"
+  },
+  "05_test_video_kaggle (2).ipynb": {
+    "bytes": 21587,
+    "sha256": "c85b3452536295a7efa0654381f31a4fa4bcd5875caec669512bc92a21dbc214"
+  },
+  "ket_qua_train_yolo11m_4class_img1280 (1)\\train_yolo11m_4class_img1280\\train\\weights\\best.pt": {
+    "bytes": 40582508,
+    "sha256": "8a56eba83b439a6b617304c8985047b7f8b58c4a932b354a17fbd460e00adfdc"
+  },
+  "ket_qua_train_yolo11m_4class_img1280 (1)\\train_yolo11m_4class_img1280\\train\\results.csv": {
+    "bytes": 5418,
+    "sha256": "9042744b0608220d5fbaf24e0cb361ee847c71bd22069fba6e83767608874ff0"
+  },
+  "ket_qua_train_yolo11m_4class_img1280 (1)\\train_yolo11m_4class_img1280\\ket_qua_val_test.csv": {
+    "bytes": 310,
+    "sha256": "432a9e0b5d6b6e2c6ac22f3a6b86bb0ddb6d16f2104d660adc67b9d8ffce7f1b"
+  },
+  "ket_qua_video\\ket_qua_video\\SNMOT-134_boxes.csv": {
+    "bytes": 381410,
+    "sha256": "30048671f6da53a33a0fbdbc4865c65ece86458106ea2576b3424dea7e2dd4a7"
+  },
+  "ket_qua_video\\ket_qua_video\\SNMOT-136_boxes.csv": {
+    "bytes": 387304,
+    "sha256": "ef676b888235414f9f3a81ad2198395d8b76841f85d5afdcf4eb3e92372745f0"
+  },
+  "ket_qua_video\\ket_qua_video\\SNMOT-139_boxes.csv": {
+    "bytes": 466167,
+    "sha256": "d4c2b23f8cfb8aa0757f24a447db4b6ca54443f8255d5447366250f4b1de3085"
+  },
+  "ket_qua_video\\ket_qua_video\\SNMOT-145_boxes.csv": {
+    "bytes": 312930,
+    "sha256": "caf73eebb7e87f0c2af9bdd37f0257fe01b17019791b9d2c68ca013aa5b8f9f3"
+  },
+  "ket_qua_video\\ket_qua_video\\SNMOT-148_boxes.csv": {
+    "bytes": 442493,
+    "sha256": "622f6668980f69f8188212341c015fcc9b88d89fd78f2dad31b07bc1a9fcd614"
+  }
+}

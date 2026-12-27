@@ -1,0 +1,13 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+139 11m {'mota': 0.0012860357946629097, 'num_switches': 2.0, 'num_fragmentations': 24.0, 'precision': 0.000758643112604207, 'recall': 0.0007501875468867159, 'num_false_positives': 7.0, 'num_misses': 7.0, 'team_acc': 0.00011859582542705915}
+151 11m {}
+157 11m {}
+163 11m {'num_fragmentations': 2.0}
+170 11m {'num_fragmentations': 4.0}
+136 11m {'mota': 0.0005132811497498002, 'num_switches': 2.0, 'num_fragmentations': 2.0, 'precision': 0.00012771392081734056, 'recall': 0.00012832028743758883, 'num_false_positives': 1.0, 'num_misses': 1.0}
+145 11m {'mota': 0.00194836824159772, 'num_switches': 2.0, 'num_fragmentations': 5.0, 'precision': 0.0009131228802505831, 'recall': 0.0008524111056990025, 'num_false_positives': 7.0, 'num_misses': 7.0}

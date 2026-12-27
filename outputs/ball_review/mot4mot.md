@@ -1,0 +1,9 @@
+# Kiểm tra trọng số MOT4MOT – SoccerNet 2023
+
+**Chưa xác minh được checkpoint YOLOv8l chuyên bóng do nhóm MOT4MOT phát hành công khai.** Không có đường dẫn tải trọng số đủ căn cứ để chạy hay ghi nhận kết quả dưới tên MOT4MOT.
+
+- [Amazon Science](https://www.amazon.science/publications/soccernet-2023-tracking-challenge-mot4mot-team-technical-report) ghi tên Gal Shitrit, Ishay Be’ery và Ido Yerushalmy. Nút Download trỏ đến [PDF bốn trang](https://cdn.amazon.science/85/d3/d80367db49e193628f1214bdd10a/soccernet-2023-tracking-challenge-mot4mot-team-technical-report.pdf). Cả bản này và [bản arXiv](https://arxiv.org/pdf/2308.16651) đều không dẫn đến mã hay trọng số.
+- Khi tra [GitHub theo README](https://api.github.com/search/repositories?q=MOT4MOT+in%3Areadme), kết quả duy nhất là [SoccerNet/sn-tracking](https://github.com/SoccerNet/sn-tracking#2023-challenge-leaderboard-detection--association). Mục MOT4MOT ghi điểm toàn hệ thống trong bảng xếp hạng. Tìm theo tên nhóm, tên tác giả và SoccerNet trong các kho Amazon không xác định được kho phát hành.
+- Tra [Hugging Face Models](https://huggingface.co/api/models?search=mot4mot) và [Spaces](https://huggingface.co/api/spaces?search=mot4mot) theo tên nhóm không có kết quả. Tìm kiếm web không thấy liên kết Google Drive gắn được với tác giả. Phạm vi tra cứu là tài nguyên công khai có thể tìm thấy theo các tên trên.
+
+Nếu muốn thử kỹ thuật của nhóm ngay, dùng ứng viên bóng của V8 hoặc P2 ở ngưỡng 0,05. Lấy tâm có điểm cao nhất từng khung hình, làm trơn đa thức bậc 3 cửa sổ 51 khung hình, chọn lại ứng viên gần nhất cách quỹ đạo dưới 100 px ở 1920×1080 rồi nội suy tuyến tính. Ghi rõ đây là **thử hậu xử lý theo MOT4MOT trên detector của dự án**. Điểm AP50 95% và AP50–95 71% là kết quả detector của tác giả trên 200 khung hình được xem thủ công, không dùng làm kết quả của bản thử này. [Mô tả phương pháp và phép đo, trang 2–3](https://arxiv.org/pdf/2308.16651#page=2).

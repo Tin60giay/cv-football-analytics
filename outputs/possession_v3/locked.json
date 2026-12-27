@@ -1,0 +1,9 @@
+{
+  "mask": 15,
+  "sha": {
+    "E:\\Github\\CVFootball_W1_notebook\\project_GPT\\experiments\\possession_v3\\core.py": "3b19fd041c9947dece6a2b1154933cae3300a783d3749b1eb303f6eca782c631",
+    "E:\\Github\\CVFootball_W1_notebook\\project_GPT\\experiments\\possession_v3\\possession.py": "645d52ad02c766b00319938cfa8b7f58354a6ef1d38e7fe9dcb6c778eb72c092",
+    "E:\\Github\\CVFootball_W1_notebook\\project_GPT\\experiments\\possession_v3\\evaluate.py": "f939699763012e4c80d20de103908f22e091c6f8d2801b11a41d6913ea6e1060",
+    "outputs\\possession3\\audit.csv": "fba63d77d3b3d369af43608ec37c967a9a911c9c68c6c7bf242f58f8a9660410"
+  }
+}

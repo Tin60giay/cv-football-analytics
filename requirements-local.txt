@@ -1,0 +1,7 @@
+# Core CUDA packages are inherited from the already verified project_novel Conda environment.
+# Exact installed versions are recorded per run in metadata.json/requirements_snapshot.txt.
+ultralytics==8.4.174
+nbformat==5.10.4
+nbclient==0.10.4
+motmetrics==1.4.0
+lap==0.5.13

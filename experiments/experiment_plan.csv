@@ -1,0 +1,12 @@
+experiment_id,status,priority,parent,change,held_constant,primary_metrics,decision
+E00,planned,1,original,"Reproduce notebook 05 and save raw/final detections","YOLO11m checkpoint; imgsz1280; fixed clips; original thresholds","Output consistency; frame alignment; metadata completeness","Establish reproducible baseline"
+E01,planned,2,E00,"Lower detector candidate conf and retain confirmed low-confidence recoveries","Detector; images; tracker algorithm; team logic","Recall; FP/frame; IDF1; IDSW","Retain if recovery improves with acceptable error tradeoff"
+E02,planned,3,E01,"Replace ByteTrack with BoT-SORT plus camera compensation","Detector; clips; candidate/output policy; team logic","HOTA; IDF1; IDSW; time/frame","Select based on quality and runtime"
+E03,planned,4,E02,"Add compatible appearance ReID","Detector; tracker settings except appearance; clips","IDF1; IDSW; crowded/re-entry subsets; runtime","Retain if identity benefit justifies overhead"
+E04,planned,5,best_tracking,"Quality-gated jersey features and temporal team estimates","Detector; tracker; clips","Team accuracy; unknown coverage; cross-team identity errors","Verify accuracy and coverage together"
+E05,planned,6,best_people,"Separate ball association using raw detector candidates","Detector weights; imgsz; people pipeline","Ball recall; precision; center error; gap length","Report observed and inferred trajectory separately"
+E06,planned,7,best_pipeline,"Add curated difficult frames and referee hard negatives for finetuning","Evaluation split; inference policy; training budget","Per-class AP; ball recall; referee FP; ID stability","Choose checkpoint on validation only"
+E07,planned,8,best_pipeline,"Compare YOLO26 or dedicated ball ROI/tiled inference","Data split; evaluation; explicit compute budget","Detection/ball quality; latency; GPU memory","Keep only measured benefit; do not assume newer wins"
+E08,planned,9,best_pipeline,"Integrate pitch calibration and minimap","Chosen detection/tracking/team/ball pipeline","Reprojection error; valid calibration coverage","Enable meters only after geometry validation"
+E09,planned,10,best_geometry,"Possession and speed estimates","Validated tracks; timestamps; calibration","Labeled possession agreement; position/speed error where GT exists","Preserve unknown and uncertainty"
+E10,planned,11,best_offline,"FP16/TensorRT and runtime profiling","Frozen quality reference; fixed resolution and clips","End-to-end FPS; latency; dropped frames; quality regression","Optimize toward realtime with measured tradeoffs"

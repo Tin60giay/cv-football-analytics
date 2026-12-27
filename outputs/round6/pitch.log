@@ -1,0 +1,12 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+SV_kp SNGS-051 151
+SV_lines SNGS-051 151
+SNGS-051 750 151 10596 10595 [    0.72615      1.6383] 0
+SV_kp SNGS-032 151
+SV_lines SNGS-032 151
+SNGS-032 750 149 8698 8665 [    0.79224      2.0257] 31

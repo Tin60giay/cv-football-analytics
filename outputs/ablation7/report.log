@@ -1,0 +1,8 @@
+{'v7': {'code': 'C+V', 'tracker': 'BoT-SORT', 'osnet': True, 'gta_link': True, 'offline_teams': True, 'pitch_filter': False, 'low_switch': 'C+V+P', 'max_mota': 'A+V', 'omit_one_clip': {'151': 'C+V', '157': 'F+V', '163': 'C', '170': 'C+V'}}, 'v8': {'code': 'C+V', 'tracker': 'BoT-SORT', 'osnet': True, 'gta_link': True, 'offline_teams': True, 'pitch_filter': False, 'low_switch': 'A+V', 'max_mota': 'A+V', 'omit_one_clip': {'151': 'C+V', '157': 'C+V', '163': 'C+V', '170': 'C+V'}}, '11m': {'code': 'C+V', 'tracker': 'BoT-SORT', 'osnet': True, 'gta_link': True, 'offline_teams': True, 'pitch_filter': False, 'low_switch': 'A+V', 'max_mota': 'C+V', 'omit_one_clip': {'151': 'C+V', '157': 'C+V', '163': 'C+V', '170': 'C+V'}}}
+model  game code     idf1  num_switches     mota  team_acc
+  11m     9  C+V 0.782315           130 0.916253  0.972341
+  11m     8  C+V 0.808671           145 0.872168  0.929255
+   v7     9  C+V 0.757004           184 0.889305  0.963726
+   v7     8  C+V 0.737544           238 0.809602  0.974914
+   v8     9  C+V 0.813725           174 0.911168  0.995575
+   v8     8  C+V 0.778561           144 0.859888  0.949920

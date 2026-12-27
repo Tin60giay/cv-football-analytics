@@ -1,0 +1,151 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+151 v8 A 9535 0.6972 4.1
+151 v8 B 9627 0.695 7.9
+
+Splitting tracklets:   0%|          | 0/86 [00:00<?, ?it/s]
+Splitting tracklets:   6%|5         | 5/86 [00:00<00:01, 40.98it/s]
+Splitting tracklets:  13%|#2        | 11/86 [00:00<00:01, 42.16it/s]
+Splitting tracklets:  50%|#####     | 43/86 [00:00<00:00, 140.18it/s]
+Splitting tracklets:  73%|#######3  | 63/86 [00:00<00:00, 160.59it/s]
+Splitting tracklets: 100%|##########| 86/86 [00:00<00:00, 156.61it/s]
+151 v8 C 9627 0.8781 11.5
+151 v8 D 9842 0.6879 14.3
+151 v8 E 9831 0.7031 18.6
+
+Splitting tracklets:   0%|          | 0/126 [00:00<?, ?it/s]
+Splitting tracklets:   4%|3         | 5/126 [00:00<00:03, 39.38it/s]
+Splitting tracklets:   8%|7         | 10/126 [00:00<00:02, 39.01it/s]
+Splitting tracklets:  37%|###6      | 46/126 [00:00<00:00, 165.34it/s]
+Splitting tracklets:  76%|#######6  | 96/126 [00:00<00:00, 282.48it/s]
+Splitting tracklets: 100%|##########| 126/126 [00:00<00:00, 248.19it/s]
+151 v8 F 9831 0.8221 21.7
+157 v8 A 9021 0.5622 3.3
+157 v8 B 9107 0.5904 6.4
+
+Splitting tracklets:   0%|          | 0/75 [00:00<?, ?it/s]
+Splitting tracklets:   7%|6         | 5/75 [00:00<00:01, 41.20it/s]
+Splitting tracklets:  21%|##1       | 16/75 [00:00<00:00, 75.62it/s]
+Splitting tracklets:  33%|###3      | 25/75 [00:00<00:00, 79.58it/s]
+Splitting tracklets:  60%|######    | 45/75 [00:00<00:00, 120.34it/s]
+Splitting tracklets:  79%|#######8  | 59/75 [00:00<00:00, 123.45it/s]
+Splitting tracklets: 100%|##########| 75/75 [00:00<00:00, 132.93it/s]
+157 v8 C 9107 0.8446 9.4
+157 v8 D 9524 0.5215 11.6
+157 v8 E 9430 0.5941 15.4
+
+Splitting tracklets:   0%|          | 0/107 [00:00<?, ?it/s]
+Splitting tracklets:   6%|5         | 6/107 [00:00<00:01, 59.96it/s]
+Splitting tracklets:  33%|###2      | 35/107 [00:00<00:00, 188.50it/s]
+Splitting tracklets:  50%|#####     | 54/107 [00:00<00:00, 110.82it/s]
+Splitting tracklets:  92%|#########1| 98/107 [00:00<00:00, 197.60it/s]
+Splitting tracklets: 100%|##########| 107/107 [00:00<00:00, 185.59it/s]
+157 v8 F 9430 0.715 18.8
+163 v8 A 9531 0.6371 2.9
+163 v8 B 9699 0.6667 5.7
+
+Splitting tracklets:   0%|          | 0/79 [00:00<?, ?it/s]
+Splitting tracklets:   8%|7         | 6/79 [00:00<00:01, 57.10it/s]
+Splitting tracklets:  18%|#7        | 14/79 [00:00<00:00, 67.95it/s]
+Splitting tracklets:  43%|####3     | 34/79 [00:00<00:00, 120.25it/s]
+Splitting tracklets:  58%|#####8    | 46/79 [00:00<00:00, 95.53it/s] 
+Splitting tracklets:  82%|########2 | 65/79 [00:00<00:00, 122.50it/s]
+Splitting tracklets: 100%|##########| 79/79 [00:00<00:00, 123.66it/s]
+163 v8 C 9699 0.7504 8.6
+163 v8 D 10111 0.5274 10.8
+163 v8 E 10026 0.6293 14.2
+
+Splitting tracklets:   0%|          | 0/125 [00:00<?, ?it/s]
+Splitting tracklets:   5%|4         | 6/125 [00:00<00:02, 56.86it/s]
+Splitting tracklets:  10%|9         | 12/125 [00:00<00:02, 55.32it/s]
+Splitting tracklets:  33%|###2      | 41/125 [00:00<00:00, 154.70it/s]
+Splitting tracklets:  54%|#####4    | 68/125 [00:00<00:00, 187.57it/s]
+Splitting tracklets:  83%|########3 | 104/125 [00:00<00:00, 243.38it/s]
+Splitting tracklets: 100%|##########| 125/125 [00:00<00:00, 209.52it/s]
+163 v8 F 10026 0.6595 17.5
+170 v8 A 11721 0.6873 3.6
+170 v8 B 11889 0.7007 7.8
+
+Splitting tracklets:   0%|          | 0/105 [00:00<?, ?it/s]
+Splitting tracklets:  17%|#7        | 18/105 [00:00<00:00, 153.85it/s]
+Splitting tracklets:  32%|###2      | 34/105 [00:00<00:00, 73.25it/s] 
+Splitting tracklets:  42%|####1     | 44/105 [00:00<00:00, 80.23it/s]
+Splitting tracklets:  58%|#####8    | 61/105 [00:00<00:00, 100.71it/s]
+Splitting tracklets: 100%|##########| 105/105 [00:00<00:00, 147.37it/s]
+170 v8 C 11889 0.7756 11.3
+170 v8 D 12306 0.5508 13.8
+170 v8 E 12285 0.707 18.4
+
+Splitting tracklets:   0%|          | 0/145 [00:00<?, ?it/s]
+Splitting tracklets:   3%|3         | 5/145 [00:00<00:03, 45.70it/s]
+Splitting tracklets:  17%|#6        | 24/145 [00:00<00:01, 112.72it/s]
+Splitting tracklets:  25%|##4       | 36/145 [00:00<00:01, 101.01it/s]
+Splitting tracklets:  32%|###2      | 47/145 [00:00<00:01, 91.14it/s] 
+Splitting tracklets:  46%|####6     | 67/145 [00:00<00:00, 112.66it/s]
+Splitting tracklets:  73%|#######3  | 106/145 [00:00<00:00, 186.79it/s]
+Splitting tracklets: 100%|##########| 145/145 [00:00<00:00, 187.22it/s]
+170 v8 F 12285 0.7391 22.2
+136 v8 A 8212 0.7122 2.9
+136 v8 B 8296 0.7453 5.9
+
+Splitting tracklets:   0%|          | 0/76 [00:00<?, ?it/s]
+Splitting tracklets:  11%|#         | 8/76 [00:00<00:00, 68.35it/s]
+Splitting tracklets:  24%|##3       | 18/76 [00:00<00:00, 80.86it/s]
+Splitting tracklets:  36%|###5      | 27/76 [00:00<00:00, 77.19it/s]
+Splitting tracklets:  78%|#######7  | 59/76 [00:00<00:00, 157.34it/s]
+Splitting tracklets: 100%|##########| 76/76 [00:00<00:00, 164.00it/s]
+136 v8 C 8296 0.8027 8.4
+136 v8 D 8493 0.5835 10.4
+136 v8 E 8509 0.7212 13.7
+
+Splitting tracklets:   0%|          | 0/82 [00:00<?, ?it/s]
+Splitting tracklets:   7%|7         | 6/82 [00:00<00:01, 57.05it/s]
+Splitting tracklets:  16%|#5        | 13/82 [00:00<00:01, 55.51it/s]
+Splitting tracklets:  28%|##8       | 23/82 [00:00<00:00, 71.96it/s]
+Splitting tracklets:  46%|####6     | 38/82 [00:00<00:00, 96.19it/s]
+Splitting tracklets: 100%|##########| 82/82 [00:00<00:00, 156.70it/s]
+136 v8 F 8509 0.7125 16.8
+139 v8 A 9631 0.7131 3.4
+139 v8 B 9672 0.7621 7.1
+
+Splitting tracklets:   0%|          | 0/59 [00:00<?, ?it/s]
+Splitting tracklets:   3%|3         | 2/59 [00:00<00:03, 14.52it/s]
+Splitting tracklets:  14%|#3        | 8/59 [00:00<00:01, 35.19it/s]
+Splitting tracklets:  20%|##        | 12/59 [00:00<00:01, 33.65it/s]
+Splitting tracklets:  31%|###       | 18/59 [00:00<00:00, 42.48it/s]
+Splitting tracklets:  51%|#####     | 30/59 [00:00<00:00, 65.81it/s]
+Splitting tracklets: 100%|##########| 59/59 [00:00<00:00, 86.61it/s]
+139 v8 C 9672 0.8009 10.4
+139 v8 D 9834 0.6959 12.6
+139 v8 E 9823 0.6742 16.5
+
+Splitting tracklets:   0%|          | 0/61 [00:00<?, ?it/s]
+Splitting tracklets:   7%|6         | 4/61 [00:00<00:01, 35.42it/s]
+Splitting tracklets:  15%|#4        | 9/61 [00:00<00:01, 35.67it/s]
+Splitting tracklets:  23%|##2       | 14/61 [00:00<00:01, 39.57it/s]
+Splitting tracklets:  38%|###7      | 23/61 [00:00<00:00, 54.31it/s]
+Splitting tracklets:  70%|#######   | 43/61 [00:00<00:00, 98.60it/s]
+Splitting tracklets: 100%|##########| 61/61 [00:00<00:00, 95.59it/s]
+139 v8 F 9823 0.7026 19.7
+145 v8 A 7476 0.6391 3.0
+145 v8 B 7658 0.6628 4.9
+
+Splitting tracklets:   0%|          | 0/102 [00:00<?, ?it/s]
+Splitting tracklets:   6%|5         | 6/102 [00:00<00:01, 54.83it/s]
+Splitting tracklets:  16%|#5        | 16/102 [00:00<00:01, 78.60it/s]
+Splitting tracklets:  90%|######### | 92/102 [00:00<00:00, 378.31it/s]
+Splitting tracklets: 100%|##########| 102/102 [00:00<00:00, 319.04it/s]
+145 v8 C 7658 0.7321 6.7
+145 v8 D 8162 0.4345 8.5
+145 v8 E 8148 0.4849 11.1
+
+Splitting tracklets:   0%|          | 0/118 [00:00<?, ?it/s]
+Splitting tracklets:   4%|4         | 5/118 [00:00<00:02, 47.87it/s]
+Splitting tracklets:  10%|#         | 12/118 [00:00<00:01, 59.21it/s]
+Splitting tracklets:  45%|####4     | 53/118 [00:00<00:00, 214.01it/s]
+Splitting tracklets: 100%|##########| 118/118 [00:00<00:00, 321.90it/s]
+145 v8 F 8148 0.5291 13.0

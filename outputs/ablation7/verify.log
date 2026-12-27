@@ -1,0 +1,19 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+151 v8 C 1 0 OK
+151 v7 F 1 1 OK
+157 11m A 0 0 OK
+163 v8 D 1 1 OK
+170 v7 B 0 1 OK
+136 11m E 0 0 OK
+Traceback (most recent call last):
+  File "E:\Github\CVFootball_W1_notebook\project_GPT\experiments\ablation7\verify.py", line 19, in <module>
+    verify(n,model,method,vote,pitch)
+  File "E:\Github\CVFootball_W1_notebook\project_GPT\experiments\ablation7\verify.py", line 14, in verify
+    assert abs(v-row[key])<1e-7,(n,model,k,v,row[key])
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: (139, 'v8', 'num_fragmentations', 115.0, 121.0)

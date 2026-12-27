@@ -1,0 +1,20 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đường bóng • CV Football</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091219;color:#f5f8fb;font:15px system-ui}main{width:min(1120px,96%,140vh);margin:3vh auto}
+header,nav,footer,section{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+h1{margin:0 auto 0 0;font-size:clamp(22px,3vw,32px)}a{color:#79e6db;text-decoration:none}a:hover{text-decoration:underline}
+button,select{border:1px solid #374651;color:inherit;background:#15222c;padding:8px 13px;border-radius:8px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:#67e6da}button.active{color:#081319;background:#7ceddb}
+article{position:relative;aspect-ratio:16/9;background:black}video,canvas{position:absolute;width:100%;height:100%;inset:0}canvas{pointer-events:none}
+section,footer{color:#b6c6d3;gap:16px}input{accent-color:#7ceddb}#state{margin-left:auto;font-weight:600}nav{gap:7px}
+</style><main>
+<header><h1>Đường bóng</h1><a href="Highlights.mp4">Xem nhanh · 42 giây</a> / <a href="Ball_Trail.mp4">Video đầy đủ</a></header>
+<nav id="list">Pha tiêu biểu</nav>
+<article><video id="v" src="Source.mp4" controls playsinline preload="auto"></video><canvas id="overlay" width="1280" height="720"></canvas></article>
+<section><label><input type="checkbox" id="on" checked> Bám bóng</label><label><input type="checkbox" id="zoom" checked> Cận cảnh 2×</label>
+<label>Vệt <select id="size"><option value="22">Dài</option><option value="10">Ngắn</option><option value="1">Chỉ vòng tròn</option></select></label>
+<select id="rate" aria-label="Tốc độ"><option>1</option><option>0.5</option><option>0.25</option><option>1.5</option></select>
+<button id="back">↶ 3 giây</button><span id="state"></span></section>
+<footer><span style="color:#ffe540">● Vị trí dự đoán</span><span style="color:#ff80de">┄ Nội suy</span><span style="color:#ff9947">● Nhiều ứng viên</span>Vệt 2D đã bù chuyển động camera. Mất dấu sẽ ngắt vệt.</footer>
+</main><script src="tracks.js"></script><script src="player.js"></script></html>

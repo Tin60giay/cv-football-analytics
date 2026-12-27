@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/round11/switches.py": "ed40064b38d0ebe8d18717cec6cc8fa018042939773748ae95920959ee6a500e",
+    "experiments/round11/study11.py": "1322e0463aee20cf09f5d2a025fc5e1c07ec67851603b7d65038bf661ec3279b",
+    "experiments/round11/prepare11.py": "4d166460bfa2780afbfe25d99edf344e8ca21bd41cbfc7c106589e1525ca52ed",
+    "experiments/round10/relink.py": "f7608828efb1136262a337eb00a00c1c535be33b1a1819effffd92a2bae5a2d2",
+    "experiments/round9/guard.py": "a5542d803abf07842e59212575a55988149d523a2f722a249ef1f8890bdbd25c",
+    "experiments/round9/evaluate9.py": "7e3bd333a388b81f64991a36254c99a0fcaeaa1628f0c2a1b653b4d39e348ec2"
+  },
+  "test": [
+    "F_20220220_1_1680_1710",
+    "F_20220220_1_1710_1740"
+  ],
+  "choice": "both",
+  "criterion": "highest dev mean IDF1 across 18 old clips, excluding game 8",
+  "variant": "V8 C+V, panorama tiled into 4 views, identity GMC"
+}

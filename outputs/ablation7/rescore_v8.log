@@ -1,0 +1,13 @@
+{'name': 'SNMOT-139', 'imdir': 'img1', 'framerate': '25', 'seqlength': '750', 'imwidth': '1920', 'imheight': '1080', 'imext': '.jpg'}    frame  gt_id    x    y   w    h      cls     team   x1   y1   x2   y2
+0      0      1  179  389  60  104  referee  unknown  179  389  239  493
+1      1      1  181  389  61  104  referee  unknown  181  389  242  493
+2      2      1  183  389  61  104  referee  unknown  183  389  244  493
+3      3      1  185  389  62  105  referee  unknown  185  389  247  494
+4      4      1  187  389  62  105  referee  unknown  187  389  249  494
+139 v8 {'mota': 0.00042867859822104393, 'num_switches': 2.0, 'num_fragmentations': 12.0, 'precision': 0.00010932546190001169, 'recall': 0.000107169649555372, 'num_false_positives': 1.0, 'num_misses': 1.0, 'team_acc': 0.0001186098920650247}
+151 v8 {}
+157 v8 {}
+163 v8 {'mota': 0.00022779043280174438, 'num_switches': 4.0, 'num_fragmentations': 4.0, 'precision': 0.00011174432897531617, 'recall': 0.0001138952164009277, 'num_false_positives': 1.0, 'num_misses': 1.0}
+170 v8 {}
+136 v8 {'mota': 0.0003849608623123224, 'num_switches': 1.0, 'num_fragmentations': 1.0, 'precision': 0.0002555583950933915, 'recall': 0.0002566405748747336, 'num_false_positives': 2.0, 'num_misses': 2.0}
+145 v8 {'mota': 0.0013395031660983214, 'num_switches': 3.0, 'num_fragmentations': 5.0, 'precision': 0.0005592841163311046, 'recall': 0.00048709206039943, 'num_false_positives': 4.0, 'num_misses': 4.0}

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "experiments/round10/relink.py": "f7608828efb1136262a337eb00a00c1c535be33b1a1819effffd92a2bae5a2d2",
+    "experiments/round10/study10.py": "8decffcd194abb215a299a967d9dfc713e52c68c7be342e6bdb9b58bc8c48dfa",
+    "experiments/round9/evaluate9.py": "7e3bd333a388b81f64991a36254c99a0fcaeaa1628f0c2a1b653b4d39e348ec2",
+    "experiments/round9/guard.py": "a5542d803abf07842e59212575a55988149d523a2f722a249ef1f8890bdbd25c",
+    "experiments/round9/prepare.py": "ede0143e271905e67f009cd4cf274570a1cd46cd8de86f018392b146551795ee"
+  },
+  "test": [
+    "v_ITo3sCnpw_k_c011",
+    "v_i2_L4qquVg0_c009"
+  ],
+  "choice": "global",
+  "criterion": "highest mean IDF1 on game 9 with fewer extra IDs than motion and fewer minority matches than base"
+}

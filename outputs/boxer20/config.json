@@ -1,0 +1,28 @@
+{
+  "V8": {
+    "source": "V8"
+  },
+  "Boxer base": {
+    "thr": 0
+  },
+  "Boxer old": {},
+  "Fusion old": {
+    "source": "Both"
+  },
+  "Boxer new": {
+    "source": "Boxer",
+    "thr": 0.05,
+    "scale": 10,
+    "gap": 10,
+    "weight": 1,
+    "motion": true
+  },
+  "Both new": {
+    "source": "Both",
+    "thr": 0.05,
+    "scale": 22,
+    "gap": 10,
+    "weight": 0.5,
+    "motion": true
+  }
+}

@@ -1,0 +1,6 @@
+seq,game,frames,player_pred_ids,player_gt_ids,team_mapping,player_matches,team_accuracy_matched_with_unknown,team_accuracy_matched_known,unknown_team_pct,consecutive_gt_id_changes,consecutive_gt_team_changes,pred_ids_matching_both_teams_at_least_5_frames
+SNMOT-134,8,750,66,19,"{0: 'left', 1: 'right'}",6325,0.9856126482213439,0.996642685851319,1.1067193675889329,14,12,0
+SNMOT-136,8,750,97,20,"{0: 'left', 1: 'right'}",6647,0.9180081239656989,0.9286257799421701,1.1433729502030991,24,25,5
+SNMOT-139,8,750,76,17,"{0: 'left', 1: 'right'}",8158,0.9540328511890169,0.9577898104848634,0.39225300318705564,17,11,7
+SNMOT-145,8,750,108,20,"{0: 'right', 1: 'left'}",5436,0.9538263428991905,0.9569952011812477,0.33112582781456956,39,27,6
+SNMOT-148,8,750,64,19,"{0: 'right', 1: 'left'}",7792,0.9883213552361396,0.9981853532080363,0.9881930184804929,14,14,1

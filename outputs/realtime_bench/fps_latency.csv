@@ -1,0 +1,5 @@
+config,detector,imgsz,with_reid,calib_stride,decode_ms,yolo_ms,gmc_ms,reid_jersey_ms,track_team_ms,calib_ms,compute_mean_ms,e2e_mean_ms,e2e_p50_ms,e2e_p95_ms,compute_fps,e2e_fps,meets_25fps_compute,meets_25fps_e2e,kp_runs,ln_fallbacks
+V8_Online_Full,V8_YOLO26m,1280,True,5,9.24,45.0,19.15,50.9,2.52,41.72,159.29,168.78,131.96,343.46,6.28,5.92,False,False,30,0
+V8_Online_NoReID,V8_YOLO26m,1280,False,10,9.05,45.23,18.34,4.74,1.82,20.62,90.75,100.04,79.37,282.78,11.02,10.0,False,False,15,0
+V7_Online_ReID,V7_YOLO11s,1280,True,5,8.42,26.17,17.82,48.08,2.36,41.2,135.63,144.26,105.8,317.91,7.37,6.93,False,False,30,0
+V7_Online_Fast960,V7_YOLO11s,960,False,10,8.66,22.3,17.86,4.5,1.83,20.67,67.15,76.03,55.46,257.14,14.89,13.15,False,False,15,0

@@ -1,0 +1,81 @@
+Ultralytics 8.4.174  Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8188MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=2, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=0, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\data\main\data.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=2, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=320, iou=0.7, kobj=1.0, line_width=None, lr0=0.0005, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=E:\Github\CVFootball_W1_notebook\project_GPT\experiments\yolo26_round1\qa_run\assets\yolo26m.pt, momentum=0.937, mosaic=0.5, multi_scale=0.0, name=M, nbs=64, nms=None, opset=None, optimize=False, optimizer=AdamW, overlap_mask=True, patience=8, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\runs\M, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=1, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+Overriding model.yaml nc=80 with nc=4
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1      1856  ultralytics.nn.modules.conv.Conv             [3, 64, 3, 2]                 
+  1                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  2                  -1  1    111872  ultralytics.nn.modules.block.C3k2            [128, 256, 1, True, 0.25]     
+  3                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  4                  -1  1    444928  ultralytics.nn.modules.block.C3k2            [256, 512, 1, True, 0.25]     
+  5                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  6                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  7                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1   1642496  ultralytics.nn.modules.block.C3k2            [1024, 512, 1, True]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    542720  ultralytics.nn.modules.block.C3k2            [1024, 256, 1, True]          
+ 17                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1   1511424  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True]           
+ 20                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1974784  ultralytics.nn.modules.block.C3k2            [1024, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1   2804784  ultralytics.nn.modules.head.Detect           [4, 1, True, [256, 512, 512]] 
+YOLO26m summary: 280 layers, 21,779,056 parameters, 21,779,056 gradients, 75.0 GFLOPs
+
+Transferred 756/768 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mdownloading yolo26n.pt for AMP checks (one-time, not used for training)...
+WARNING [34m[1mAMP: [0mchecks skipped. Offline and unable to download YOLO26n for AMP checks. Setting 'amp=True'. If you experience zero-mAP or NaN losses you can disable AMP with amp=False.
+[34m[1mtrain: [0mFast image access  (ping: 0.10.0 ms, read: 346.048.7 MB/s, size: 243.8 KB)
+
+[K[34m[1mtrain: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\data\main\labels\train... 12 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 12/12 471.3it/s 0.0s
+[34m[1mtrain: [0mNew cache created: E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\data\main\labels\train.cache
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 1622.0157.2 MB/s, size: 290.0 KB)
+
+[K[34m[1mval: [0mScanning E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\data\main\labels\val... 4 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4 458.3it/s 0.0s
+[34m[1mval: [0mNew cache created: E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\data\main\labels\val.cache
+[34m[1moptimizer:[0m AdamW(lr=0.0005, momentum=0.937) with parameter groups 124 weight(decay=0.0), 136 weight(decay=0.0005), 136 bias(decay=0.0)
+Using 12 train, 4 val images for fraction=1.0 at imgsz=320
+Using 0 dataloader workers
+Logging results to [1mE:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\work\runs\M[0m
+Starting training for 2 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+
+[K        1/2     0.561G       2.62      3.553   0.004396         83        320: 0% ──────────── 0/6  2.1s
+[K        1/2     0.727G       2.36      3.558   0.005059         52        320: 16% ━━────────── 1/6 1.6it/s 2.3s<3.1s
+[K        1/2     0.775G      2.424       3.58   0.005048         41        320: 33% ━━━━──────── 2/6 3.4it/s 2.4s<1.2s
+[K        1/2     0.775G      2.302      3.616   0.005099         25        320: 50% ━━━━━━────── 3/6 4.9it/s 2.6s<0.6s
+[K        1/2     0.775G      2.287      3.617   0.005077         55        320: 66% ━━━━━━━━──── 4/6 5.7it/s 2.7s<0.4s
+[K        1/2     0.775G      2.215      3.663   0.005264         26        320: 83% ━━━━━━━━━━── 5/6 6.5it/s 2.8s<0.2s
+[K        1/2     0.775G      2.215      3.663   0.005264         26        320: 100% ━━━━━━━━━━━━ 6/6 2.1it/s 2.8s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 4.6it/s 0.2s
+                   all          4         74      0.015       0.23      0.145     0.0873
+[Drive] M 1/2 OK
+Traceback (most recent call last):
+  File "E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\train.py", line 145, in <module>
+    try:train(tag,int(sys.argv[2]) if len(sys.argv)>2 else (2 if SMALL else BATCH[tag]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\train.py", line 129, in train
+    else:model.train(**opts,project=str(WORK/'runs'),name=tag,exist_ok=True,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anacona\envs\project_novel\Lib\site-packages\ultralytics\engine\model.py", line 895, in train
+    self.trainer.train()
+  File "D:\Anacona\envs\project_novel\Lib\site-packages\ultralytics\engine\trainer.py", line 262, in train
+    self._do_train()
+  File "D:\Anacona\envs\project_novel\Lib\site-packages\ultralytics\engine\trainer.py", line 668, in _do_train
+    self.run_callbacks("on_model_save")
+  File "D:\Anacona\envs\project_novel\Lib\site-packages\ultralytics\engine\trainer.py", line 234, in run_callbacks
+    callback(self)
+  File "E:\Github\CVFootball_W1_notebook\project_GPT\experiments\v8_colab\qa\train.py", line 124, in save
+    if os.getenv('V8_QA_BREAK')=='1' and epoch==1:raise InterruptedError('QA restart')
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+InterruptedError: QA restart

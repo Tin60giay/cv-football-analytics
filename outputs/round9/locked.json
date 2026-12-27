@@ -1,0 +1,15 @@
+{
+  "method": "motion",
+  "test": [
+    "v_2QhNRucNC7E_c017",
+    "v_dw7LOz17Omg_c053",
+    "v_G-vNjfx1GGc_c004"
+  ],
+  "select": "game 9 mean IDF1",
+  "sha": {
+    "experiments\\round9\\evaluate9.py": "7e3bd333a388b81f64991a36254c99a0fcaeaa1628f0c2a1b653b4d39e348ec2",
+    "experiments\\round9\\fetch9.py": "e73ee7f5d2d3f838f8df4d42130a70a0bba1faa98d4ed80f2c04d470dc82d8c0",
+    "experiments\\round9\\guard.py": "a5542d803abf07842e59212575a55988149d523a2f722a249ef1f8890bdbd25c",
+    "experiments\\round9\\prepare.py": "ede0143e271905e67f009cd4cf274570a1cd46cd8de86f018392b146551795ee"
+  }
+}
