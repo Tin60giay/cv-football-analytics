@@ -167,13 +167,15 @@
   // DOM helpers
   const $ = id => document.getElementById(id);
   const video = $('video');
-  video.addEventListener('error', () => {
-    if (!video.dataset.webFallback) {
-      video.dataset.webFallback = '1';
-      video.src = 'Source_web.mp4';
+  const applyLocalVideoFallback = () => {
+    if (!video.dataset.localFallback) {
+      video.dataset.localFallback = '1';
+      video.src = '../ball_trail/Source.mp4';
       video.load();
     }
-  });
+  };
+  video.addEventListener('error', applyLocalVideoFallback);
+  if (video.error) applyLocalVideoFallback();
   const overlay = $('overlay');
   const octx = overlay.getContext('2d');
   const minimap = $('minimap');
@@ -226,6 +228,7 @@
     spotlight: true,
     players: true,
     passes: true,
+    pitchlines: false,
     fov: true,
     voronoi: false,
     shape: true,
@@ -1528,12 +1531,89 @@
     bctx.fillRect(Math.max(0, f - 1), 0, 2, 16);
   }
 
+  // Standard 105×68m pitch markings subdivided for clean w > 0 clipping
+  const OFFLINE_PITCH_LINES = (() => {
+    const segs = [];
+    const pushLine = (x1, y1, x2, y2, n = 24) => {
+      const pts = [];
+      for (let i = 0; i <= n; i++) {
+        const u = i / n;
+        pts.push([x1 + (x2 - x1) * u, y1 + (y2 - y1) * u]);
+      }
+      segs.push(pts);
+    };
+    const pushBox = (x, y, w, h, n = 24) => {
+      pushLine(x, y, x + w, y, n);
+      pushLine(x + w, y, x + w, y + h, n);
+      pushLine(x + w, y + h, x, y + h, n);
+      pushLine(x, y + h, x, y, n);
+    };
+    const pushArc = (cx, cy, r, a0, a1, n = 48) => {
+      const pts = [];
+      for (let i = 0; i <= n; i++) {
+        const a = a0 + (a1 - a0) * (i / n);
+        pts.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]);
+      }
+      segs.push(pts);
+    };
+    pushBox(0, 0, 105, 68, 24);
+    pushLine(52.5, 0, 52.5, 68, 24);
+    pushArc(52.5, 34, 9.15, 0, Math.PI * 2, 48);
+    // Left penalty & goal area + arc
+    pushBox(0, 13.84, 16.5, 40.32, 16);
+    pushBox(0, 24.84, 5.5, 18.32, 12);
+    pushArc(11, 34, 9.15, -0.925, 0.925, 24);
+    // Right penalty & goal area + arc
+    pushBox(88.5, 13.84, 16.5, 40.32, 16);
+    pushBox(99.5, 24.84, 5.5, 18.32, 12);
+    pushArc(94, 34, 9.15, Math.PI - 0.925, Math.PI + 0.925, 24);
+    return segs;
+  })();
+
+  function drawOfflinePitchLines(ctx, H) {
+    ctx.save();
+    ctx.strokeStyle = 'rgba(0, 230, 118, 0.72)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (const seg of OFFLINE_PITCH_LINES) {
+      let prevOk = false;
+      let px = 0, py = 0;
+      for (let i = 0; i < seg.length; i++) {
+        const xm = seg[i][0];
+        const ym = seg[i][1];
+        const w = H[6] * xm + H[7] * ym + H[8];
+        if (w <= 0.05) {
+          prevOk = false;
+          continue;
+        }
+        const sx = (H[0] * xm + H[1] * ym + H[2]) / w;
+        const sy = (H[3] * xm + H[4] * ym + H[5]) / w;
+        const ok = Number.isFinite(sx) && Number.isFinite(sy) && sx >= -400 && sx <= 1680 && sy >= -400 && sy <= 1120;
+        if (ok && prevOk) {
+          ctx.moveTo(px, py);
+          ctx.lineTo(sx, sy);
+        }
+        prevOk = ok;
+        px = sx;
+        py = sy;
+      }
+    }
+    ctx.stroke();
+    ctx.restore();
+  }
+
   // Draw main video canvas overlay (1280x720)
   function drawOverlay(cData, f, holderId, possRow, t) {
     octx.clearRect(0, 0, VW, VH);
     const framePlayers = cData.players[f];
     const [state, , holderTeam, , , multi] = possRow;
     const isControl = state === 'control' && holderId !== -1;
+
+    // 0. Reprojected pitch lines check (Check H, clipped at w > 0)
+    if (layers.pitchlines && typeof OFFLINE_PITCH_H !== 'undefined') {
+      const clipH = OFFLINE_PITCH_H[String(cData.clip)];
+      if (clipH && clipH[f]) drawOfflinePitchLines(octx, clipH[f]);
+    }
 
     // 1. All players subtle foot rings
     if (layers.players) {

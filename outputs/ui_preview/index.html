@@ -82,7 +82,7 @@
         </div>
 
         <div class="video-stage">
-          <video id="video" src="../ball_trail/Source.mp4" playsinline preload="auto"></video>
+          <video id="video" src="Source_web.mp4" playsinline preload="auto"></video>
           <canvas id="overlay" width="1280" height="720"></canvas>
           <div class="stage-corner-mark tl"></div>
           <div class="stage-corner-mark tr"></div>
@@ -125,6 +125,7 @@
             <button type="button" class="layer-chip active" data-layer="spotlight"><i></i>Spotlight</button>
             <button type="button" class="layer-chip active" data-layer="players"><i></i>Cầu thủ</button>
             <button type="button" class="layer-chip active" data-layer="passes"><i></i>Đường chuyền</button>
+            <button type="button" class="layer-chip" data-layer="pitchlines"><i></i>📐 Vạch sân (Check H)</button>
           </div>
         </div>
       </section>
@@ -550,6 +551,7 @@
 
   <script src="../ball_trail/tracks.js"></script>
   <script src="data.js"></script>
+  <script src="pitch_h.js"></script>
   <script src="app.js"></script>
   <script src="live_panel.js"></script>
 </body>
